@@ -20,85 +20,21 @@ Heron of Alexandria
 Works in This Archive
 ---------------------
 
-.. container:: home-book-hero
+.. card:: metrica/index
+   :layout: hero
+   :highlights: Book I (Plane Area) <metrica/book_01/index>, Heron's Formula (I.8) <metrica/book_01/prop_08/index>
 
-   .. container:: home-book-thumb
+.. card:: definitiones/index
+   :layout: hero
+   :highlights: 133 Definitions <definitiones/definitions/index>, The Universal Gnomon <definitiones/gnomon/index>
 
-      .. image:: _static/figures/heron-i8-incircle.svg
-         :alt: Incircle construction for Heron's triangle area formula (Metrica I.8)
-         :target: metrica/index.html
+.. card:: catoptrica/index
+   :layout: hero
+   :highlights: Reflection Law (Prop. 4) <catoptrica/prop_04/index>, Symbolic Proof Demo <demos/catoptrica-reflection>
 
-   .. container:: home-book-body
-
-      .. rubric:: Schöne Edition · 1903 · 3 Books · 82 Propositions
-
-      **Metrica (*Μετρικά*)** — Heron's three-book masterwork on the measurement of plane figures, stereometric surfaces and volumes (including Dionysodorus's torus), and exact proportional area division—featuring his incircle proof of the triangle area formula and iterative square-root approximations.
-
-      .. container:: home-actions
-
-         * :doc:`Open the Metrica → <metrica/index>`
-         * :doc:`Book I (Plane Area) → <metrica/book_01/index>`
-         * :doc:`Heron's Formula (I.8) → <metrica/book_01/prop_08/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/heronian-golden-gnomon.svg
-         :alt: The Heronian golden gnomon and similarity invariant
-         :target: definitiones/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Hultsch 1864 & Heiberg 1912 · 133 Definitions · Universal Gnomon
-
-      **Definitions (*Ὅροι τῶν γεωμετρίας ὀνομάτων*)** — A philosophical primer enriching Euclid's static boundaries with kinematic generation, rigid-motion symmetry, and the *Universal Gnomon* linking arithmetic sequences, squares, and golden-ratio scaling.
-
-      .. container:: home-actions
-
-         * :doc:`Open Definitions → <definitiones/index>`
-         * :doc:`Browse 133 Definitions → <definitiones/definitions/index>`
-         * :doc:`The Universal Gnomon → <definitiones/gnomon/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/catoptrica-reflection.svg
-         :alt: Shortest-path proof of the Law of Reflection (Catoptrica Prop. 4)
-         :target: catoptrica/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Schmidt Edition · 1900 · Variational Optics
-
-      **Catoptrics (*Κατοπτρικά / De speculis*)** — Formulates the earliest variational principle in mathematical physics, deducing the law of equal reflection angles from the postulate that nature acts along the shortest path.
-
-      .. container:: home-actions
-
-         * :doc:`Open Catoptrics → <catoptrica/index>`
-         * :doc:`Reflection Law (Prop. 4) → <catoptrica/prop_04/index>`
-         * :doc:`Symbolic Proof Demo → <demos/catoptrica-reflection>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/dioptra-mountain-tunnel.svg
-         :alt: Orthogonal coordinate traverse for two-portal mountain tunneling (Dioptra Ch. 15)
-         :target: dioptra/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Schöne Edition · 1903 · Geodesy & Instrumentation
-
-      **On the Dioptra (*Περὶ διόπτρας*)** — Describes the ancient precision sighting instrument and its application to surveying, astronomical alignment, and excavating a straight tunnel simultaneously from opposite sides of a mountain.
-
-      .. container:: home-actions
-
-         * :doc:`Open On the Dioptra → <dioptra/index>`
-         * :doc:`Mountain Tunnel (Ch. 15) → <dioptra/cap_15/index>`
-         * :doc:`Geodetic Demo → <demos/golden-gnomon-dioptra>`
+.. card:: dioptra/index
+   :layout: hero
+   :highlights: Mountain Tunnel (Ch. 15) <dioptra/cap_15/index>, Geodetic Demo <demos/golden-gnomon-dioptra>
 
 Key Features
 ------------

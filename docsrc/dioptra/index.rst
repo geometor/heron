@@ -13,6 +13,9 @@
 :folio: Schöne 188–314 · Cod. Par. suppl. gr. 607
 :tracks: English: index | Greek: title-el
 :excerpt: Precision geodetic instruments, theodolite engineering, orthogonal coordinate traverse, and two-portal mountain tunneling (Tunnel of Eupalinus paradigm).
+:kicker: Schöne Edition · 1903 · Geodesy & Instrumentation
+:description: Describes the ancient precision sighting instrument and its application to surveying, astronomical alignment, and excavating a straight tunnel simultaneously from opposite sides of a mountain.
+:card_image: _static/figures/dioptra-mountain-tunnel.svg
 
 .. _dioptra-index:
 

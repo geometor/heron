@@ -13,6 +13,9 @@
 :folio: Hultsch 7–23 · Heiberg IV, 1–160
 :tracks: English: index | Greek: title-el
 :excerpt: Philosophical primer on geometric foundations, enriching Euclid's static boundaries with kinematic generation, rigid-motion symmetry, three-postulate economy, direct proofs, and the Universal Gnomon.
+:kicker: Hultsch 1864 & Heiberg 1912 · 133 Definitions · Universal Gnomon
+:description: A philosophical primer enriching Euclid's static boundaries with kinematic generation, rigid-motion symmetry.
+:card_image: _static/figures/heronian-golden-gnomon.svg
 
 .. _unit-definitiones-catoptrica-dioptra-en:
 .. _definitiones-index:

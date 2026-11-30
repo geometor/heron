@@ -13,6 +13,9 @@
 :folio: Schmidt 324–372 · Olympiodorus In Meteora III.2
 :tracks: English: index | Greek: title-el
 :excerpt: The first variational principle of mathematical physics: deduction of the Law of Reflection from the principle that Nature acts along the shortest path (διʼ ἐλαχίστων).
+:kicker: Schmidt Edition · 1900 · Variational Optics
+:description: Formulates the earliest variational principle in mathematical physics, deducing the law of equal reflection angles from the postulate that nature acts along the shortest path.
+:card_image: _static/figures/catoptrica-reflection.svg
 
 .. _catoptrica-index:
 
