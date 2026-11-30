@@ -69,7 +69,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Heron, Archimedes, Dionysodorus, Olympiodorus, Moerbeke, Schöne, Hultsch, Heiberg, and Schmidt
-      * :doc:`Concordance <concordance>` & :doc:`Bibliography </bibliography/index>` — Folio-to-proposition concordance and critical sources
+      * :doc:`Concordance </concordance/index>` & :doc:`Bibliography </bibliography/index>` — Folio-to-proposition concordance and critical sources
       * :doc:`Glossary <glossary>` — Key Greek mensuration, optical, and geodetic terms
 
    .. container:: home-col
@@ -89,7 +89,7 @@ Reference & Project
    catoptrica/index
    dioptra/index
    demos/index
-   concordance
+   concordance/index
    bibliography/index
    people/index
    glossary
