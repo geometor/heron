@@ -30,40 +30,322 @@
         "heron-mission"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/apollonius-conics": {
+      "id": "bibliography/apollonius-conics",
+      "docname": "bibliography/apollonius-conics",
+      "type": "reference",
+      "title": "Conics (Κωνικά)",
+      "url": "https://geometor.github.io/heron/bibliography/apollonius-conics.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Apollonius of Perga — Conics (Κωνικά) (Book I (oblique cone & elliptic section)) [c. 200 BCE] Key: apollonius:conics Underpins Metrica I.34 (ellipse as oblique section of a right circular cylinder) and II.1–4…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Conics (Κωνικά)",
+      "facets": {
+        "author": "Apollonius of Perga",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "apollonius_conics"
+      },
+      "labels": [
+        "cite-apollonius-conics"
+      ]
+    },
+    "bibliography/archimedes-circle": {
+      "id": "bibliography/archimedes-circle",
+      "docname": "bibliography/archimedes-circle",
+      "type": "reference",
+      "title": "Measurement of a Circle (Κύκλου μέτρησις)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-circle.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — Measurement of a Circle (Κύκλου μέτρησις) (Props. 1–3 (ed. Heiberg Vol. I, pp. 258–271)) [c. 240 BCE] Key: archimedes:circle Cited explicitly in Metrica I.26 for Circle = (1/2) circumference radius…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Measurement of a Circle (Κύκλου μέτρησις)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_circle"
+      },
+      "labels": [
+        "cite-archimedes-circle"
+      ]
+    },
+    "bibliography/archimedes-conoids": {
+      "id": "bibliography/archimedes-conoids",
+      "docname": "bibliography/archimedes-conoids",
+      "type": "reference",
+      "title": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-conoids.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων) (Prop. 4 (ed. Heiberg Vol. I)) [c. 220 BCE] Key: archimedes:conoids Cited in Metrica I.34 for the exact area of an ellipse (πab, the…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "On Conoids and Spheroids (Περὶ κωνοειδέων καὶ σφαιροειδέων)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-220",
+        "year_sort": -220,
+        "year_label": "ca. 220 BCE",
+        "year_display": "ca. 220 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_conoids"
+      },
+      "labels": [
+        "cite-archimedes-conoids"
+      ]
+    },
+    "bibliography/archimedes-method": {
+      "id": "bibliography/archimedes-method",
+      "docname": "bibliography/archimedes-method",
+      "type": "reference",
+      "title": "The Method of Mechanical Theorems (Περὶ τῶν μηχανικῶν θεωρημάτων πρὸς Ἐρατοσθένην ἔφοδος / Ἐφοδικόν)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-method.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — The Method of Mechanical Theorems (Περὶ τῶν μηχανικῶν θεωρημάτων πρὸς Ἐρατοσθένην ἔφοδος / Ἐφοδικόν) (Props. 12–15 (ed. Heiberg Vol. II, 1913)) [c. 215 BCE] Key: archimedes:method Cited by name (ἐν…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "The Method of Mechanical Theorems (Περὶ τῶν μηχανικῶν θεωρημάτων πρὸς Ἐρατοσθένην ἔφοδος / Ἐφοδικόν)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-215",
+        "year_sort": -215,
+        "year_label": "ca. 215 BCE",
+        "year_display": "ca. 215 BCE",
+        "edition_year": "1906"
+      },
+      "bib": {
+        "citation_key": "archimedes_method"
+      },
+      "labels": [
+        "cite-archimedes-method"
+      ]
+    },
+    "bibliography/archimedes-parabola": {
+      "id": "bibliography/archimedes-parabola",
+      "docname": "bibliography/archimedes-parabola",
+      "type": "reference",
+      "title": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-parabola.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς) (Prop. 24 (ed. Heiberg Vol. II)) [c. 240 BCE] Key: archimedes:parabola Cited in Metrica I.32 & I.35 for the exact 4/3 ratio of any parabolic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Quadrature of the Parabola (Τετραγωνισμὸς παραβολῆς)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_parabola"
+      },
+      "labels": [
+        "cite-archimedes-parabola"
+      ]
+    },
+    "bibliography/archimedes-plinthides": {
+      "id": "bibliography/archimedes-plinthides",
+      "docname": "bibliography/archimedes-plinthides",
+      "type": "reference",
+      "title": "On Plinths and Cylinders (Περὶ πλινθίδων καὶ κυλίνδρων — lost)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-plinthides.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — On Plinths and Cylinders (Περὶ πλινθίδων καὶ κυλίνδρων — lost) (Cited in Metrica I.26 (Schöne p. 66)) [c. 230 BCE] Key: archimedes:plinthides Lost Archimedean treatise cited solely by Hero in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "On Plinths and Cylinders (Περὶ πλινθίδων καὶ κυλίνδρων — lost)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-230",
+        "year_sort": -230,
+        "year_label": "ca. 230 BCE",
+        "year_display": "ca. 230 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_plinthides"
+      },
+      "labels": [
+        "cite-archimedes-plinthides"
+      ]
+    },
+    "bibliography/archimedes-sphere-cylinder": {
+      "id": "bibliography/archimedes-sphere-cylinder",
+      "docname": "bibliography/archimedes-sphere-cylinder",
+      "type": "reference",
+      "title": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου)",
+      "url": "https://geometor.github.io/heron/bibliography/archimedes-sphere-cylinder.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Archimedes — On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου) (Books I–II (I.33–34, I.42–43, II.2; ed. Heiberg Vol. I)) [c. 225 BCE] Key: archimedes:sphere-cylinder Cited in Metrica I.37–39 (spherical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder (Περὶ σφαίρας καὶ κυλίνδρου)",
+      "facets": {
+        "author": "Archimedes",
+        "year": "-225",
+        "year_sort": -225,
+        "year_label": "ca. 225 BCE",
+        "year_display": "ca. 225 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere_cylinder"
+      },
+      "labels": [
+        "cite-archimedes-sphere-cylinder"
+      ]
+    },
+    "bibliography/dionysodorus-speira": {
+      "id": "bibliography/dionysodorus-speira",
+      "docname": "bibliography/dionysodorus-speira",
+      "type": "reference",
+      "title": "On the Torus (Περὶ τῆς σπείρας — lost)",
+      "url": "https://geometor.github.io/heron/bibliography/dionysodorus-speira.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Dionysodorus — On the Torus (Περὶ τῆς σπείρας — lost) (Cited in Metrica II.13 (Schöne pp. 126–130)) [c. 200 BCE] Key: dionysodorus:speira Lost Hellenistic treatise whose central theorem—expressing the volume of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "On the Torus (Περὶ τῆς σπείρας — lost)",
+      "facets": {
+        "author": "Dionysodorus",
+        "year": "-200",
+        "year_sort": -200,
+        "year_label": "ca. 200 BCE",
+        "year_display": "ca. 200 BCE"
+      },
+      "bib": {
+        "citation_key": "dionysodorus_speira"
+      },
+      "labels": [
+        "cite-dionysodorus-speira"
+      ]
+    },
+    "bibliography/euclid-data": {
+      "id": "bibliography/euclid-data",
+      "docname": "bibliography/euclid-data",
+      "type": "reference",
+      "title": "Data (Δεδομένα)",
+      "url": "https://geometor.github.io/heron/bibliography/euclid-data.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Euclid — Data (Δεδομένα) (Props. 1–94 (ed. Menge)) [c. 300 BCE] Key: euclid:data Provides the deductive ‘given’ (δοθέν) analysis language used in every proposition of Hero’s Metrica before the numerical…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Data (Δεδομένα)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_data"
+      },
+      "labels": [
+        "cite-euclid-data"
+      ]
+    },
+    "bibliography/euclid-divisions": {
+      "id": "bibliography/euclid-divisions",
+      "docname": "bibliography/euclid-divisions",
+      "type": "reference",
+      "title": "On Divisions of Figures (Περὶ διαιρέσεων βιβλίον)",
+      "url": "https://geometor.github.io/heron/bibliography/euclid-divisions.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Euclid — On Divisions of Figures (Περὶ διαιρέσεων βιβλίον) (Preserved in Arabic epitome of al-Sijzī & Fibonacci’s Practica geometriae) [c. 300 BCE] Key: euclid:divisions Classical precursor to Book III of Hero’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "On Divisions of Figures (Περὶ διαιρέσεων βιβλίον)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_divisions"
+      },
+      "labels": [
+        "cite-euclid-divisions"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Στοιχεῖα)",
+      "url": "https://geometor.github.io/heron/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Euclid — Elements (Στοιχεῖα) (Books I–XIII (ed. Heiberg / trans. Heath, geometor/euclid & geometor/elements)) [c. 300 BCE] Key: euclid:elements Axiomatic foundation of Hero’s synthetic proofs: Book II gnomons…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Elements (Στοιχεῖα)",
+      "facets": {
+        "author": "Euclid",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/heath-1921": {
+      "id": "bibliography/heath-1921",
+      "docname": "bibliography/heath-1921",
+      "type": "reference",
+      "title": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus",
+      "url": "https://geometor.github.io/heron/bibliography/heath-1921.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Sir Thomas Little Heath — A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus (Oxford: Clarendon Press, Ch. XVIII (‘Heron of Alexandria’), pp. 298–354) [1921] Key: heath:1921 Classic…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "A History of Greek Mathematics, Vol. II: From Aristarchus to Diophantus",
+      "facets": {
+        "author": "Sir Thomas Little Heath",
+        "year": "-270",
+        "year_sort": -270,
+        "year_label": "ca. 270 BCE",
+        "year_display": "ca. 270 BCE",
+        "edition_year": "1921"
+      },
+      "bib": {
+        "citation_key": "heath_1921"
+      },
+      "labels": [
+        "cite-heath-1921"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/heron/bibliography.html",
+      "url": "https://geometor.github.io/heron/bibliography/",
       "kicker": "GEOMETOR • heron",
-      "description": "Critical register of public-domain Greek/Latin editions of Hero of Alexandria, ancient mathematical treatises cited in the Metrica, Catoptrica, and Dioptra, and companion GEOMETOR works. Every :cite: reference resolves directly below.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 70).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
         "codex-bibliography",
-        "bibliography",
-        "cite-hultsch-1864",
-        "cite-schoene-1903",
-        "cite-heiberg-1912",
-        "cite-schmidt-1900",
-        "cite-apollonius-conics",
-        "cite-archimedes-circle",
-        "cite-archimedes-conoids",
-        "cite-archimedes-method",
-        "cite-archimedes-parabola",
-        "cite-archimedes-plinthides",
-        "cite-archimedes-sphere-cylinder",
-        "cite-dionysodorus-speira",
-        "cite-euclid-data",
-        "cite-euclid-divisions",
-        "cite-euclid-elements",
-        "cite-pappus-synagoge",
-        "cite-proclus-in-euclidem",
-        "cite-kimberling-etc",
-        "cite-wildberger-2005",
-        "cite-heath-1921"
+        "bibliography"
       ]
     },
     "catoptrica/index": {
@@ -251,7 +533,10 @@
         "concordance-catoptrica",
         "locus-catoptrica-4",
         "concordance-dioptra",
-        "locus-dioptra-15"
+        "locus-dioptra-15",
+        "cite-pappus-synagoge",
+        "cite-proclus-in-euclidem",
+        "cite-wildberger-2005"
       ]
     },
     "definitiones/definitions/el": {
@@ -3621,6 +3906,55 @@
         "person-wildberger"
       ]
     },
+    "sources/heiberg-1912": {
+      "id": "sources/heiberg-1912",
+      "docname": "sources/heiberg-1912",
+      "type": "source_record",
+      "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus",
+      "url": "https://geometor.github.io/heron/sources/heiberg-1912.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Johan Ludvig Heiberg (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus (Leipzig: B. G. Teubner, §§1–138) [1912] Key: heiberg:1912 Teubner standard…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus",
+      "facets": {
+        "author": "Johan Ludvig Heiberg (ed.)",
+        "year": "1864",
+        "year_sort": 1864,
+        "year_display": "1864",
+        "edition_year": "1912"
+      },
+      "bib": {
+        "citation_key": "heiberg_1912"
+      },
+      "labels": [
+        "cite-heiberg-1912"
+      ]
+    },
+    "sources/hultsch-1864": {
+      "id": "sources/hultsch-1864",
+      "docname": "sources/hultsch-1864",
+      "type": "source_record",
+      "title": "Heronis Alexandrini Geometricorum et Stereometricorum Reliquiae",
+      "url": "https://geometor.github.io/heron/sources/hultsch-1864.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Friedrich Hultsch (ed.) — Heronis Alexandrini Geometricorum et Stereometricorum Reliquiae (Berlin: Weidmann, pp. 1–41 (Definitiones)) [1864] Key: hultsch:1864 Public-domain Greek critical edition of Hero’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Heronis Alexandrini Geometricorum et Stereometricorum Reliquiae",
+      "facets": {
+        "author": "Friedrich Hultsch (ed.)",
+        "year": "1864",
+        "year_sort": 1864,
+        "year_display": "1864"
+      },
+      "bib": {
+        "citation_key": "hultsch_1864"
+      },
+      "labels": [
+        "cite-hultsch-1864"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -3633,6 +3967,79 @@
       "image_alt": "Sources",
       "labels": [
         "sources"
+      ]
+    },
+    "sources/kimberling-etc": {
+      "id": "sources/kimberling-etc",
+      "docname": "sources/kimberling-etc",
+      "type": "source_record",
+      "title": "Encyclopedia of Triangle Centers (ETC)",
+      "url": "https://geometor.github.io/heron/sources/kimberling-etc.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Clark Kimberling — Encyclopedia of Triangle Centers (ETC) (X(1) Incenter (geometor/etc)) [1998–present] Key: kimberling:etc Companion GEOMETOR registry of triangle centers; X(1) (the incenter H of Hero’s Metrica…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Encyclopedia of Triangle Centers (ETC)",
+      "facets": {
+        "author": "Clark Kimberling",
+        "year": "1998",
+        "year_sort": 1998,
+        "year_display": "1998"
+      },
+      "bib": {
+        "citation_key": "kimberling_etc"
+      },
+      "labels": [
+        "cite-kimberling-etc"
+      ]
+    },
+    "sources/schmidt-1900": {
+      "id": "sources/schmidt-1900",
+      "docname": "sources/schmidt-1900",
+      "type": "source_record",
+      "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "url": "https://geometor.github.io/heron/sources/schmidt-1900.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Wilhelm Schmidt & Ludwig Nix (eds.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica (Leipzig: B. G. Teubner, pp. 301–373) [1900] Key: schmidt:1900 Critical edition of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "facets": {
+        "author": "Wilhelm Schmidt & Ludwig Nix (eds.)",
+        "year": "1269",
+        "year_sort": 1269,
+        "year_display": "1269",
+        "edition_year": "1900"
+      },
+      "bib": {
+        "citation_key": "schmidt_1900"
+      },
+      "labels": [
+        "cite-schmidt-1900"
+      ]
+    },
+    "sources/schoene-1903": {
+      "id": "sources/schoene-1903",
+      "docname": "sources/schoene-1903",
+      "type": "source_record",
+      "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica",
+      "url": "https://geometor.github.io/heron/sources/schoene-1903.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Hermann Schöne (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica (Leipzig: B. G. Teubner, pp. 2–315) [1903] Key: schoene:1903 Editio princeps of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica",
+      "facets": {
+        "author": "Hermann Schöne (ed.)",
+        "year": "1903",
+        "year_sort": 1903,
+        "year_display": "1903"
+      },
+      "bib": {
+        "citation_key": "schoene_1903"
+      },
+      "labels": [
+        "cite-schoene-1903"
       ]
     },
     "sources/schoene-1903-heron-metrica": {
@@ -3683,28 +4090,20 @@
     "about-heron": "about/index",
     "heron-about": "about/index",
     "heron-mission": "about/index",
-    "codex-bibliography": "bibliography",
-    "bibliography": "bibliography",
-    "cite-hultsch-1864": "bibliography",
-    "cite-schoene-1903": "bibliography",
-    "cite-heiberg-1912": "bibliography",
-    "cite-schmidt-1900": "bibliography",
-    "cite-apollonius-conics": "bibliography",
-    "cite-archimedes-circle": "bibliography",
-    "cite-archimedes-conoids": "bibliography",
-    "cite-archimedes-method": "bibliography",
-    "cite-archimedes-parabola": "bibliography",
-    "cite-archimedes-plinthides": "bibliography",
-    "cite-archimedes-sphere-cylinder": "bibliography",
-    "cite-dionysodorus-speira": "bibliography",
-    "cite-euclid-data": "bibliography",
-    "cite-euclid-divisions": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-pappus-synagoge": "bibliography",
-    "cite-proclus-in-euclidem": "bibliography",
-    "cite-kimberling-etc": "bibliography",
-    "cite-wildberger-2005": "bibliography",
-    "cite-heath-1921": "bibliography",
+    "cite-apollonius-conics": "bibliography/apollonius-conics",
+    "cite-archimedes-circle": "bibliography/archimedes-circle",
+    "cite-archimedes-conoids": "bibliography/archimedes-conoids",
+    "cite-archimedes-method": "bibliography/archimedes-method",
+    "cite-archimedes-parabola": "bibliography/archimedes-parabola",
+    "cite-archimedes-plinthides": "bibliography/archimedes-plinthides",
+    "cite-archimedes-sphere-cylinder": "bibliography/archimedes-sphere-cylinder",
+    "cite-dionysodorus-speira": "bibliography/dionysodorus-speira",
+    "cite-euclid-data": "bibliography/euclid-data",
+    "cite-euclid-divisions": "bibliography/euclid-divisions",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-heath-1921": "bibliography/heath-1921",
+    "codex-bibliography": "bibliography/index",
+    "bibliography": "bibliography/index",
     "catoptrica-index": "catoptrica/index",
     "sec-catoptrica-reflection": "catoptrica/prop_04/index",
     "catoptrica-title-el": "catoptrica/title-el",
@@ -3741,6 +4140,9 @@
     "locus-catoptrica-4": "concordance",
     "concordance-dioptra": "concordance",
     "locus-dioptra-15": "concordance",
+    "cite-pappus-synagoge": "concordance",
+    "cite-proclus-in-euclidem": "concordance",
+    "cite-wildberger-2005": "concordance",
     "unit-definitiones-catoptrica-dioptra-el": "definitiones/definitions/el",
     "sec-definitiones": "definitiones/definitions/index",
     "sec-definitiones-gnomon": "definitiones/gnomon/index",
@@ -3940,7 +4342,12 @@
     "person-schoene-richard": "people/schoene-richard",
     "person-theaetetus": "people/theaetetus",
     "person-wildberger": "people/wildberger",
+    "cite-heiberg-1912": "sources/heiberg-1912",
+    "cite-hultsch-1864": "sources/hultsch-1864",
     "sources": "sources/index",
+    "cite-kimberling-etc": "sources/kimberling-etc",
+    "cite-schmidt-1900": "sources/schmidt-1900",
+    "cite-schoene-1903": "sources/schoene-1903",
     "source-schoene-1903-heron-metrica": "sources/schoene-1903-heron-metrica",
     "usage": "usage/index"
   }
