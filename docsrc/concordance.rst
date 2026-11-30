@@ -279,3 +279,23 @@ Codex tracks: :doc:`Book Overview </dioptra/index>` · :doc:`Summary </dioptra/s
 
   * elements: Book VI.4 similar right triangles
   * Exact symbolic model: ``geometor.heron.constructions.construct_dioptra_tunnel``
+
+Subsequent Scholarship & Mathematical Lineage
+---------------------------------------------
+
+Later studies, commentaries, and mathematical developments written after the original author's lifetime—housed here in the Concordance rather than the primary :doc:`Bibliography <bibliography/index>`:
+
+.. _cite-pappus-synagoge:
+
+* **Pappus of Alexandria** (ca. 340 CE) — *Synagoge (Mathematical Collection)*
+  Pappus of Alexandria — Synagoge (Mathematical Collection) (Book VII.42 (Centroid Theorem) & Book VIII (Mechanics) (geometor/pappus)) [c. 340 CE] Key: pappus:synagoge Companion GEOMETOR treatise; generalizes…
+
+.. _cite-proclus-in-euclidem:
+
+* **Proclus Diadochus** (ca. 470 CE) — *Commentary on the First Book of Euclid's Elements*
+  Proclus Diadochus — Commentary on the First Book of Euclid's Elements (Friedlein 1873, pp. 196, 305, 323–326, 340–346, 429 (geometor/proclus)) [c. 470 CE] Key: proclus:in-euclidem Companion GEOMETOR treatise…
+
+.. _cite-wildberger-2005:
+
+* **Norman J. Wildberger** (2005) — *Divine Proportions: Rational Trigonometry to Universal Geometry*
+  Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (Wild Egg Books, Ch. 7 (Archimedes' Function & Quadrea, geometor/wildberger W.07)) [2005] Key: wildberger:2005 Companion…
