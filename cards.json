@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/heron/about/",
+      "kicker": "GEOMETOR • heron",
       "description": "GEOMETOR heron establishes a comprehensive Digital Scriptorium Book Codex and exact constructive symbolic suite dedicated to Hero (Heron) of Alexandria (fl. c. 60 CE). Occupying a singular crossroads in classical mathematical history…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -35,6 +36,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/heron/bibliography.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Critical register of public-domain Greek/Latin editions of Hero of Alexandria, ancient mathematical treatises cited in the Metrica, Catoptrica, and Dioptra, and companion GEOMETOR works. Every :cite: reference resolves directly below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -71,7 +73,7 @@
       "title": "Catoptrics",
       "url": "https://geometor.github.io/heron/catoptrica/",
       "subtitle": "Κατοπτρικά / De speculis — Hero of Alexandria (ed. Wilhelm Schmidt, 1900)",
-      "kicker": "Schmidt Edition · 1900 · Variational Optics",
+      "kicker": "GEOMETOR • heron",
       "hero_kicker": "Schmidt Edition · 1900 · Variational Optics",
       "description": "Formulates the earliest variational principle in mathematical physics, deducing the law of equal reflection angles from the postulate that nature acts along the shortest path.",
       "description_source": "meta",
@@ -84,7 +86,11 @@
         "year_sort": 60,
         "year_label": "ca. 60 CE",
         "year_display": "ca. 60 CE",
-        "edition_year": "1903"
+        "edition_year": "1903",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "catoptrica-index"
@@ -96,10 +102,16 @@
       "type": "notes",
       "title": "Scholarly Notes — Catoptrica Transmission & Variational Physics",
       "url": "https://geometor.github.io/heron/catoptrica/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "For centuries, the medieval Latin treatise De speculis—translated from Greek at Viterbo on December 31, 1269 by William of Moerbeke—circulated under the name of Claudius Ptolemy (Ptolemaei De speculis). In 1871–1900, Valentin Rose and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Scholarly Notes — Catoptrica Transmission & Variational Physics"
+      "image_alt": "Scholarly Notes — Catoptrica Transmission & Variational Physics",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "catoptrica/prop_04/el": {
       "id": "catoptrica/prop_04/el",
@@ -107,11 +119,18 @@
       "type": "translation",
       "title": "Ἥρωνος Κατοπτρικά — Διʼ Ἐλαχίστων Ἀνάκλασις",
       "url": "https://geometor.github.io/heron/catoptrica/prop_04/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Πρὸς ἴσας γὰρ γωνίας ἑαυταῖς κλῶνται αἱ εὐθεῖαι αἱ ἀπὸ τῆς ὄψεως πρὸς τὰ κάτοπτρα καὶ τὰ ὁρώμενα φερόμεναι. διὰ τί οὖν μὴ καὶ πρὸς ἀνίσους γωνίας κλῶνται; ἐροῦμεν οὖν πρὸς τοῦτο, ὅτι ἡ φύσις οὐδὲν μάτην ἐργάζεται οὐδὲ ματαιοπονεῖ· εἰ δὲ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/catoptrica-reflection.svg",
-      "image_alt": "Κατοπτρικά — Διʼ Ἐλαχίστων Ἀνάκλασις"
+      "image_alt": "Κατοπτρικά — Διʼ Ἐλαχίστων Ἀνάκλασις",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      }
     },
     "catoptrica/prop_04/index": {
       "id": "catoptrica/prop_04/index",
@@ -119,11 +138,18 @@
       "type": "proposition",
       "title": "Catoptrica Prop. 4: Variational Shortest-Path Proof of the Law of Reflection",
       "url": "https://geometor.github.io/heron/catoptrica/prop_04/",
+      "kicker": "GEOMETOR • heron",
       "description": "In his Catoptrica—preserved in medieval Latin translation by William of Moerbeke (Schmidt 1900, pp. 324–329) and verbatim in the original Greek by Olympiodorus (Commentary on Aristotle’s Meteorology III.2, Schmidt 1900, pp. 368–372, Fig.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/catoptrica-reflection.svg",
       "image_alt": "Hero Catoptrica Prop. 4 — Variational Shortest-Path Proof of Reflection (Schmidt Fig. 92)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-catoptrica-reflection"
       ]
@@ -134,10 +160,16 @@
       "type": "summary",
       "title": "Summary — Catoptrica & Variational Reflection",
       "url": "https://geometor.github.io/heron/catoptrica/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Variational Mathematical Physics (Catoptrica Prop. 4): - Deduces the Law of Specular Reflection (\\theta_i = \\theta_r, or equal spreads s_i = s_r) from the teleological minimum principle Nature acts along shortest paths (διʼ ἐλαχίστων) by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Summary — Catoptrica & Variational Reflection"
+      "image_alt": "Summary — Catoptrica & Variational Reflection",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "catoptrica/title-el": {
       "id": "catoptrica/title-el",
@@ -146,11 +178,16 @@
       "title": "Ἥρωνος Κατοπτρικά",
       "url": "https://geometor.github.io/heron/catoptrica/title-el.html",
       "subtitle": "Περὶ Ἀνακλάσεως (ed. W. Schmidt, 1900)",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Ἥρωνος Κατοπτρικά",
       "facets": {
-        "author": "Ἥρων ὁ Ἀλεξανδρεύς"
+        "author": "Ἥρων ὁ Ἀλεξανδρεύς",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "catoptrica-title-el"
@@ -162,6 +199,7 @@
       "type": "article",
       "title": "Changelog",
       "url": "https://geometor.github.io/heron/changelog.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Synchronized .. picture:: geometric figures onto all 5 Greek source track units alongside the English translation tracks and rebuilt inline SVGs with explicit viewBox dimensions and scoped theme styles (publish v0.4.6).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -176,6 +214,7 @@
       "type": "apparatus",
       "title": "Concordance",
       "url": "https://geometor.github.io/heron/concordance.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Bidirectional scholarly concordance mapping Hero of Alexandria’s Metrica (ed. Hermann Schöne, 1903), Catoptrica (ed. Wilhelm Schmidt & Ludwig Nix, 1900), Dioptra (ed. Schöne, 1903), and Definitiones (ed. Friedrich Hultsch, 1864 / J. L.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -221,10 +260,17 @@
       "type": "translation",
       "title": "Ἥρωνος Ὅροι τῶν Γεωμετρίας Ὀνομάτων",
       "url": "https://geometor.github.io/heron/definitiones/definitions/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "α΄. Σημεῖον (Heiberg §1 / Hultsch p. 7 §1–2): Σημεῖόν ἐστιν, οὗ μέρος οὐθέν, ἢ πέρας ἀδιάστατον ἢ ὅρος γραμμῆς, ἀσώματον καὶ ἀμερὲς καὶ ἀμέγεθες, θέσιν μόνην ἔχον, νοητῇ μόνῃ ἐπιβολῇ καταληπτόν.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Ἥρωνος Ὅροι τῶν Γεωμετρίας Ὀνομάτων",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "unit-definitiones-catoptrica-dioptra-el"
       ]
@@ -235,10 +281,17 @@
       "type": "section",
       "title": "Definitiones: Genetic Motion, Axial Symmetry & Postulate Economy",
       "url": "https://geometor.github.io/heron/definitiones/definitions/",
+      "kicker": "GEOMETOR • heron",
       "description": "Setting forth for Dionysius the foundational definitions of geometry (Ὅροι τῶν γεωμετρίας ὀνομάτων) alongside Euclid’s Elements, let the primary boundary terms be characterized by kinematic generation, minimal length, and rotational…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Definitiones: Genetic Motion, Axial Symmetry & Postulate Economy",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-definitiones"
       ]
@@ -249,11 +302,18 @@
       "type": "translation",
       "title": "Ὅροι νη΄ — Καθόλου Γνώμων",
       "url": "https://geometor.github.io/heron/definitiones/gnomon/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "νη΄ [Hultsch νθ΄]. Καθόλου Γνώμων (Heiberg §58 / Hultsch p. 21 §59): Γνώμων δέ ἐστι κυρίως μὲν ἐν παραλληλογράμμῳ χωρίῳ ἓν ὁποιονοῦν τῶν περὶ τὴν διάμετρον παραλληλογράμμων σὺν τοῖς δυσὶ παραπληρώμασιν· καθόλου δὲ γνώμων ἐστὶ πᾶν ὃ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/heronian-golden-gnomon.svg",
-      "image_alt": "Ὅροι νη΄ — Καθόλου Γνώμων"
+      "image_alt": "Ὅροι νη΄ — Καθόλου Γνώμων",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      }
     },
     "definitiones/gnomon/index": {
       "id": "definitiones/gnomon/index",
@@ -261,11 +321,18 @@
       "type": "section",
       "title": "Definitiones §58: The Universal Gnomon & Golden Self-Similarity",
       "url": "https://geometor.github.io/heron/definitiones/gnomon/",
+      "kicker": "GEOMETOR • heron",
       "description": "Definition 58 — Universal Gnomon (Καθόλου Γνώμων, Heiberg §58 / Hultsch p. 21 §59):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/heronian-golden-gnomon.svg",
       "image_alt": "Hero Definitiones 58 — Universal Golden Gnomon Recursive Similarity in Q(phi)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-definitiones-gnomon"
       ]
@@ -277,7 +344,7 @@
       "title": "Definitions",
       "url": "https://geometor.github.io/heron/definitiones/",
       "subtitle": "Ὅροι τῶν γεωμετρίας ὀνομάτων — Hero of Alexandria (ed. Friedrich Hultsch, 1864 / J. L. Heiberg, 1912)",
-      "kicker": "Hultsch 1864 & Heiberg 1912 · 133 Definitions · Universal Gnomon",
+      "kicker": "GEOMETOR • heron",
       "hero_kicker": "Hultsch 1864 & Heiberg 1912 · 133 Definitions · Universal Gnomon",
       "description": "A philosophical primer enriching Euclid’s static boundaries with kinematic generation, rigid-motion symmetry.",
       "description_source": "meta",
@@ -290,7 +357,11 @@
         "year_sort": 60,
         "year_label": "ca. 60 CE",
         "year_display": "ca. 60 CE",
-        "edition_year": "1903"
+        "edition_year": "1903",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "unit-definitiones-catoptrica-dioptra-en",
@@ -303,10 +374,16 @@
       "type": "notes",
       "title": "Scholarly Notes — Definitiones & Proclus Commentary",
       "url": "https://geometor.github.io/heron/definitiones/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Hero’s Definition 58 («καθόλου δὲ γνώμων ἐστὶ πᾶν ὃ προσλαβὸν ὁτιοῦν, ἀριθμὸν ἢ σχῆμα, ποιεῖ τὸ ὅλον ὅμοιον ᾧ προσείληφεν») inspired one of the most celebrated chapters of modern mathematical biology: Chapter XI (“The Equiangular Spiral”)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Scholarly Notes — Definitiones & Proclus Commentary"
+      "image_alt": "Scholarly Notes — Definitiones & Proclus Commentary",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "definitiones/summary": {
       "id": "definitiones/summary",
@@ -314,10 +391,16 @@
       "type": "summary",
       "title": "Summary — Definitiones & Universal Gnomon",
       "url": "https://geometor.github.io/heron/definitiones/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Noetics & Axiomatics (Definitiones & In Euclidem): - Pairs Euclidean static definitions with kinematic generation (flowing point -> line; compass rotation -> circle; semicircle revolution -> sphere) and rigid-motion symmetry (axial…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Summary — Definitiones & Universal Gnomon"
+      "image_alt": "Summary — Definitiones & Universal Gnomon",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "definitiones/title-el": {
       "id": "definitiones/title-el",
@@ -326,11 +409,16 @@
       "title": "Ὅροι τῶν Γεωμετρίας Ὀνομάτων",
       "url": "https://geometor.github.io/heron/definitiones/title-el.html",
       "subtitle": "Ἥρωνος Ἀλεξανδρέως (ed. F. Hultsch 1864 / J. L. Heiberg 1912)",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Ὅροι τῶν Γεωμετρίας Ὀνομάτων",
       "facets": {
-        "author": "Ἥρων ὁ Ἀλεξανδρεύς"
+        "author": "Ἥρων ὁ Ἀλεξανδρεύς",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "definitiones-title-el"
@@ -342,6 +430,7 @@
       "type": "article",
       "title": "Proportional Area Divisions & ∛100 (Metrica Book III)",
       "url": "https://geometor.github.io/heron/demos/area-division-book-iii.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Exact Mean-Proportional Compass Cuts Carrying Zero “Millet-Seed” Error — Codex References: /metrica/book_03/prop_01/index, /metrica/book_03/prop_02/index",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -357,6 +446,7 @@
       "type": "article",
       "title": "Shortest-Path Law of Reflection (Catoptrica Prop. 4)",
       "url": "https://geometor.github.io/heron/demos/catoptrica-reflection.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Hero’s Mirror-Unfolding Variational Proof Preserved in Greek by Olympiodorus — Codex Reference: /catoptrica/prop_04/index",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -372,6 +462,7 @@
       "type": "article",
       "title": "Universal Golden Gnomon & Dioptra Mountain Tunnel",
       "url": "https://geometor.github.io/heron/demos/golden-gnomon-dioptra.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Self-Similar Accretion in Q(φ) (Definitiones §58) & Subterranean Geodesy (Dioptra Ch. 15) — Codex Reference: /definitiones/gnomon/index · /dioptra/cap_15/index",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -387,6 +478,7 @@
       "type": "article",
       "title": "Heron’s Formula Synthetic Proof & Quadrea (Metrica I.8)",
       "url": "https://geometor.github.io/heron/demos/heron-formula-proof.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Exact Compass-and-Straightedge Model of Hero’s Incircle & Cyclic Quadrilateral Proof — Codex Reference: /metrica/book_01/prop_08/index",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -402,6 +494,7 @@
       "type": "article",
       "title": "Symbolic Constructions & Demos",
       "url": "https://geometor.github.io/heron/demos/",
+      "kicker": "GEOMETOR • heron",
       "description": "100% Exact SymPy & geometor.model Demonstrations Bringing Hero of Alexandria’s Geometry Alive",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -417,6 +510,7 @@
       "type": "article",
       "title": "Iterative Square-Root Extraction on √720 (Metrica I.8)",
       "url": "https://geometor.github.io/heron/demos/sqrt-720-iteration.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Exact Rational Convergents & Quadratic Error Squaring on Hero’s (7, 8, 9) Triangle — Codex Reference: /metrica/book_01/prop_08/index",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -431,11 +525,18 @@
       "type": "translation",
       "title": "Ἥρωνος Περὶ Διόπτρας Κεφ. ιε΄ — Ὄρος Διορύξαι",
       "url": "https://geometor.github.io/heron/dioptra/cap_15/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ιε΄. Ὄρος διορύξαι ἐπʼ εὐθείας τῶν στομίων τοῦ ὀρύγματος ἐπὶ τοῦ ὄρους δοθέντων.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/dioptra-mountain-tunnel.svg",
-      "image_alt": "Περὶ Διόπτρας Κεφ. ιε΄ — Ὄρος Διορύξαι ἐπʼ Εὐθείας"
+      "image_alt": "Περὶ Διόπτρας Κεφ. ιε΄ — Ὄρος Διορύξαι ἐπʼ Εὐθείας",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      }
     },
     "dioptra/cap_15/index": {
       "id": "dioptra/cap_15/index",
@@ -443,11 +544,18 @@
       "type": "section",
       "title": "Dioptra Ch. 15: Tunneling a Mountain from Both Ends simultaneously",
       "url": "https://geometor.github.io/heron/dioptra/cap_15/",
+      "kicker": "GEOMETOR • heron",
       "description": "With the sighting and leveling dioptra (Περὶ διόπτρας, Schöne 1903, pp. 188–314, Ch. 15, pp. 238–240, Fig. 95), to bore a straight underground tunnel (ὑπόνομος) through a mountain simultaneously from two given portals so that the two…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/dioptra-mountain-tunnel.svg",
       "image_alt": "Hero Dioptra Ch. 15 — Orthogonal Traverse and Similar-Triangle Sighting for Two-Portal Mountain Tunneling (Schöne Fig. 95)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-dioptra-tunnel"
       ]
@@ -459,7 +567,7 @@
       "title": "On the Dioptra",
       "url": "https://geometor.github.io/heron/dioptra/",
       "subtitle": "Περὶ διόπτρας — Hero of Alexandria (ed. Hermann Schöne, 1903)",
-      "kicker": "Schöne Edition · 1903 · Geodesy & Instrumentation",
+      "kicker": "GEOMETOR • heron",
       "hero_kicker": "Schöne Edition · 1903 · Geodesy & Instrumentation",
       "description": "Describes the ancient precision sighting instrument and its application to surveying, astronomical alignment, and excavating a straight tunnel simultaneously from opposite sides of a mountain.",
       "description_source": "meta",
@@ -472,7 +580,11 @@
         "year_sort": 60,
         "year_label": "ca. 60 CE",
         "year_display": "ca. 60 CE",
-        "edition_year": "1903"
+        "edition_year": "1903",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "dioptra-index"
@@ -484,10 +596,16 @@
       "type": "notes",
       "title": "Scholarly Notes — Dioptra Engineering & the Tunnel of Eupalinus",
       "url": "https://geometor.github.io/heron/dioptra/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "In History of Greek Mathematics (1921, Vol. II, pp. 346–351), Thomas Heath highlighted Dioptra Chapter 15 alongside Dioptra Chapter 34 (which determines the great-circle terrestrial distance between Rome and Alexandria from observations…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Scholarly Notes — Dioptra Engineering & the Tunnel of Eupalinus",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-definitiones-catoptrica-dioptra-notes"
       ]
@@ -498,10 +616,16 @@
       "type": "summary",
       "title": "Summary — Dioptra Geodesy & Subterranean Alignment",
       "url": "https://geometor.github.io/heron/dioptra/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Geodesy & Subterranean Coordinate Geometry (Dioptra Ch. 15): - Introduces a 2D Cartesian orthogonal coordinate traverse (\\sum \\Delta x, \\sum \\Delta y) around an impenetrable mountain to reconstruct the hidden right triangle \\triangle…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Summary — Dioptra Geodesy & Subterranean Alignment",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-definitiones-catoptrica-dioptra-summary"
       ]
@@ -513,11 +637,16 @@
       "title": "Ἥρωνος Περὶ Διόπτρας",
       "url": "https://geometor.github.io/heron/dioptra/title-el.html",
       "subtitle": "Γεωδαισία καὶ Ὀπτικὴ Μέτρησις (ed. H. Schöne, 1903)",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Ἥρωνος Περὶ Διόπτρας",
       "facets": {
-        "author": "Ἥρων ὁ Ἀλεξανδρεύς"
+        "author": "Ἥρων ὁ Ἀλεξανδρεύς",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "dioptra-title-el"
@@ -529,6 +658,7 @@
       "type": "apparatus",
       "title": "Glossary",
       "url": "https://geometor.github.io/heron/glossary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Lexicon of Greek mensurational, optical, geodetic, and geometric terminology in Hero of Alexandria’s Metrica, Definitiones, Catoptrica, and Dioptra, paired with modern Rational Trigonometry invariants.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -561,6 +691,7 @@
       "type": "project",
       "title": "Heron of Alexandria",
       "url": "https://geometor.github.io/heron/",
+      "kicker": "GEOMETOR • heron",
       "description": "Heron of Alexandria (fl. c. 60 CE) bridged classical Euclidean rigor with practical mensuration, geodesy, and mathematical physics. This archive brings together his four foundational treatises—Metrica, Definitions, Catoptrics, and On the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -577,6 +708,7 @@
       "title": "Metrica Book I: Plane Figures, Regular Polygons & Surfaces",
       "url": "https://geometor.github.io/heron/metrica/book_01/",
       "subtitle": "Triangles, Heron’s Formula, Polygons via φ, Circles, Annulus, Conics & Curved Surfaces",
+      "kicker": "GEOMETOR • heron",
       "description": "Plane geometry of triangles, quadrilaterals, regular polygons from 3-gon to 12-gon, circle and annulus, Archimedean plinthides, parabolic and elliptic segments, and curved surfaces.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -600,10 +732,16 @@
       "type": "notes",
       "title": "Metrica Book I — Scholarly Commentary, Historical Loci & Demonstrations",
       "url": "https://geometor.github.io/heron/metrica/book_01/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "The 1896 Constantinople Rediscovery & Archimedian Attribution of I.8: For over a millennium, Hero’s Metrica was known only through fragmentary citations in Eutocius (In Archimedis Dim. Circ.), until Richard Schöne and Paul Tannery…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book I — Scholarly Commentary, Historical Loci & Demonstrations",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-i-triangles-notes",
         "unit-book-i-polygons-circles-notes"
@@ -615,10 +753,17 @@
       "type": "translation",
       "title": "ΗΡΩΝΟΣ ΜΕΤΡΙΚΩΝ Α — ΠΡΟΟΙΜΙΟΝ",
       "url": "https://geometor.github.io/heron/metrica/book_01/prooemium/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Ἡ πρώτη γεωμετρία, καθὼς ὁ παλαιὸς ἡμᾶς διδάσκει λόγος, περὶ τὰς ἐν Αἰγύπτῳ τῶν χωρίων μετρήσεις τε καὶ διανομὰς ἠσχολεῖτο· ὅθεν καὶ γεωμετρία ἐκλήθη. τοῦ δὲ πράγματος τὴν ἐπίνοιαν τοῖς ἀνθρώποις ἡ χρεία παρεσκεύασεν· τοῦ γὰρ Νείλου τὰ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΗΡΩΝΟΣ ΜΕΤΡΙΚΩΝ Α — ΠΡΟΟΙΜΙΟΝ",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-prooemium-el",
         "unit-book-i-triangles-el"
@@ -630,10 +775,17 @@
       "type": "section",
       "title": "Preface: Egyptian Origins & Orthogonal Unit Measures",
       "url": "https://geometor.github.io/heron/metrica/book_01/prooemium/",
+      "kicker": "GEOMETOR • heron",
       "description": "Book I, Prooemium (Schöne pp. 2–6; fols. 67r–68r). Original geometry, just as the ancient account teaches us, was occupied with the measurements and distributions of land-parcels in Egypt—whence indeed it was called geometry…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Preface: Egyptian Origins & Orthogonal Unit Measures",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-prooemium"
       ]
@@ -644,10 +796,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ α΄ — Ἑτερόμηκες Ὀρθογώνιον (Σύνοψις α΄–ζ΄)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_01/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Σύνοψις τῶν α΄–ζ΄ (Schöne σσ. 6–18)· α΄. Ἑτερομήκους ὀρθογωνίου χωρίου μέτρησις (5 \\times 3 = 15). β΄. Τριγώνου ὀρθογωνίου μέτρησις (3, 4, 5 \\implies 6). γ΄. Τριγώνου ἰσοσκελοῦς μέτρησις (10, 10, 12 \\implies \\text{κάθετος } 8, \\text{…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ α΄ — Ἑτερόμηκες Ὀρθογώνιον (Σύνοψις α΄–ζ΄)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-1-7-el",
         "sec-metrica-i-1-el"
@@ -659,10 +818,17 @@
       "type": "proposition",
       "title": "Prop. I.1: Area of an Oblong Rectangle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_01/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.1 (Oblong Rectangle, Schöne pp. 6–8):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.1: Area of an Oblong Rectangle",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-1-7",
         "sec-metrica-i-1"
@@ -674,10 +840,16 @@
       "type": "proposition",
       "title": "Prop. I.2: Area of a Right-Angled Triangle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_02.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.2 (Right-Angled Triangle, Schöne p. 8):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.2: Area of a Right-Angled Triangle",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-2"
       ]
@@ -688,10 +860,16 @@
       "type": "proposition",
       "title": "Prop. I.3: Area of an Isosceles Triangle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_03.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.3 (Isosceles Triangle, Schöne pp. 8–10):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.3: Area of an Isosceles Triangle",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-3"
       ]
@@ -702,10 +880,16 @@
       "type": "proposition",
       "title": "Prop. I.4: Distinguishing Acute vs. Obtuse Scalene Triangles",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_04.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.4 (Acute vs. Obtuse Classification, Schöne pp. 10–12):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.4: Distinguishing Acute vs. Obtuse Scalene Triangles",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-4"
       ]
@@ -716,10 +900,16 @@
       "type": "proposition",
       "title": "Prop. I.5: Acute-Angled Scalene Triangle on (13, 14, 15)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_05.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.5 (Acute Scalene Triangle, Schöne pp. 12–14):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.5: Acute-Angled Scalene Triangle on (13, 14, 15)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-5"
       ]
@@ -730,10 +920,16 @@
       "type": "proposition",
       "title": "Prop. I.6: Obtuse-Angled Scalene Triangle on (13, 11, 20)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_06.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.6 (Obtuse Scalene Triangle, Schöne pp. 14–16):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.6: Obtuse-Angled Scalene Triangle on (13, 11, 20)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-6"
       ]
@@ -744,10 +940,16 @@
       "type": "proposition",
       "title": "Prop. I.7: Unified Projection Formula Without Case-Splitting",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_07.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.7 (Unified Projection Formula, Schöne pp. 16–18):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.7: Unified Projection Formula Without Case-Splitting",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-7"
       ]
@@ -758,11 +960,18 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ η΄ — Μέθοδος ἄνευ Καθέτου, Εὕρεσις Πλευρᾶς √720 καὶ Γραμμικὴ Ἀπόδειξις",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_08/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "η΄. Ἔστι δὲ καθολικὴ μέθοδος ὥστε τριῶν πλευρῶν δοθεισῶν οἱουδηποτοῦν τριγώνου τὸ ἐμβαδὸν εὑρεῖν χωρὶς καθέτου. οἷον ἔστω τὰς τοῦ τριγώνου πλευρὰς εἶναι μονάδων ζ, η, θ. σύνθες τὰ ζ καὶ τὰ η καὶ τὰ θ· γίγνεται κδ. τούτων λαβὲ τὸ ἥμισυ·…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
       "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-8-el"
       ]
@@ -773,11 +982,18 @@
       "type": "proposition",
       "title": "Prop. I.8: Synthetic Incircle Proof of Δ = √(s(s−a)(s−b)(s−c)) & Root Extraction",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_08/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.8 — Enunciation & Rule on (7, 8, 9) (Schöne p. 18; fol. 70v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
       "image_alt": "Hero Metrica I.8 — Synthetic Incircle and Cyclic Quadrilateral Proof on (13, 14, 15)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-8-proof",
         "sec-metrica-i-8-sqrt"
@@ -789,10 +1005,16 @@
       "type": "proposition",
       "title": "Prop. I.9: Triangles with Irrational Sides",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_09.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.9 (Triangles with Irrational Sides, Schöne pp. 24–26): When one or more sides of a triangle are given only in square (quadrance, e.g., AB^2 = 20, BC^2 = 12), extract their approximate rational roots by the method of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.9: Triangles with Irrational Sides"
+      "image_alt": "Prop. I.9: Triangles with Irrational Sides",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      }
     },
     "metrica/book_01/prop_10/el": {
       "id": "metrica/book_01/prop_10/el",
@@ -800,10 +1022,17 @@
       "type": "translation",
       "title": "Τραπέζιον Ὀρθογώνιον καὶ Εἰσαγωγὴ εἰς Τετράπλευρα (ι΄)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_10/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ι΄ (Schöne pp. 26–28; fols. 72r–72v). Ἐπεὶ οὖν ἐμάθομεν παντὸς τριγώνου δοθεισῶν τῶν πλευρῶν τὸ ἐμβαδὸν εὑρίσκειν, ἑξῆς μετρήσομεν καὶ τὰ τετράπλευρα χωρία, πρότερον δὲ τὰ τραπέζια καλούμενα — ὧν δύο μὲν πλευραὶ παράλληλοί εἰσιν, αἱ δὲ…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Τραπέζιον Ὀρθογώνιον καὶ Εἰσαγωγὴ εἰς Τετράπλευρα (ι΄)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "unit-book-i-polygons-circles-el",
         "sec-metrica-i-10-el"
@@ -815,10 +1044,17 @@
       "type": "proposition",
       "title": "Prop. I.10: Area of a Right-Angled Trapezium",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_10/",
+      "kicker": "GEOMETOR • heron",
       "description": "Having treated every species of triangle in Propositions I.1–I.9, observe this distinction between triangles and four-sided figures: whereas three given sides uniquely determine the angles and area of a triangle ([I.8]), four given sides…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.10: Area of a Right-Angled Trapezium",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-10-16",
         "sec-metrica-i-10"
@@ -830,10 +1066,16 @@
       "type": "proposition",
       "title": "Prop. I.11: Area of an Isosceles Trapezium",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_11.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.11 (Isosceles Trapezium, Schöne pp. 28–30):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.11: Area of an Isosceles Trapezium",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-11"
       ]
@@ -844,10 +1086,16 @@
       "type": "proposition",
       "title": "Prop. I.12: Acute-Angled General Trapezium",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_12.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.12 (Acute General Trapezium, Schöne pp. 30–32):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.12: Acute-Angled General Trapezium",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-12"
       ]
@@ -858,10 +1106,16 @@
       "type": "proposition",
       "title": "Prop. I.13: Obtuse-Angled General Trapezium",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_13.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.13 (Obtuse General Trapezium, Schöne pp. 32–36):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.13: Obtuse-Angled General Trapezium",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-13"
       ]
@@ -872,10 +1126,16 @@
       "type": "proposition",
       "title": "Prop. I.14: Area of a Rhombus",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_14.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.14 (Rhombus, Schöne pp. 36–38):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.14: Area of a Rhombus",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-14"
       ]
@@ -886,10 +1146,16 @@
       "type": "proposition",
       "title": "Prop. I.15: Area of a Rhomboid (Parallelogram)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_15.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.15 (Rhomboid, Schöne pp. 38–42):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.15: Area of a Rhomboid (Parallelogram)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-15"
       ]
@@ -900,10 +1166,16 @@
       "type": "proposition",
       "title": "Prop. I.16: Arbitrary Convex & Re-Entrant Quadrilaterals",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_16.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.16 (General & Re-Entrant Quadrilaterals, Schöne pp. 42–46):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.16: Arbitrary Convex & Re-Entrant Quadrilaterals",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-16"
       ]
@@ -914,10 +1186,16 @@
       "type": "proposition",
       "title": "Prop. I.17: Area of an Equilateral Triangle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_17.html",
+      "kicker": "GEOMETOR • heron",
       "description": "To measure every regular n-gon of given side a from n = 3 through n = 12, let us first find the area A_3 of the equilateral triangle (n = 3) both geometrically and by a close rational multiplier.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.17: Area of an Equilateral Triangle",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-17-25",
         "sec-metrica-i-17"
@@ -929,11 +1207,18 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ ιη΄ — Λῆμμα Πενταγώνου (Ἄκρος καὶ Μέσος Λόγος)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_18/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ιη΄. Λῆμμα Πενταγώνου — Ἄκρος καὶ Μέσος Λόγος (Schöne p. 50; fol. 77v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/pentagon-golden-lemma.svg",
       "image_alt": "Μετρικῶν Α΄ ιη΄ — Λῆμμα Πενταγώνου καὶ Ἄκρος καὶ Μέσος Λόγος",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-18-el"
       ]
@@ -944,11 +1229,18 @@
       "type": "proposition",
       "title": "Prop. I.18: Regular Pentagon via Extreme and Mean Ratio",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_18/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.18 & Lemma — The Regular Pentagon via Extreme and Mean Ratio (Schöne pp. 48–54; fol. 77v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/pentagon-golden-lemma.svg",
       "image_alt": "Hero Metrica I.18 — Pentagon Golden Section Lemma in Q(phi)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-18"
       ]
@@ -959,10 +1251,16 @@
       "type": "proposition",
       "title": "Prop. I.19: Area of a Regular Hexagon",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_19.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.19 (Regular Hexagon, Schöne pp. 54–56):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.19: Area of a Regular Hexagon",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-19"
       ]
@@ -973,10 +1271,16 @@
       "type": "proposition",
       "title": "Prop. I.20: Area of a Regular Heptagon",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_20.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.20 (Regular Heptagon, Schöne pp. 56–58):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.20: Area of a Regular Heptagon",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-20"
       ]
@@ -987,10 +1291,16 @@
       "type": "proposition",
       "title": "Prop. I.21: Area of a Regular Octagon",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_21.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.21 (Regular Octagon, Schöne pp. 58–60):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.21: Area of a Regular Octagon",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-21"
       ]
@@ -1001,10 +1311,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ κβ΄ — Ἐννεάγωνον διὰ τῶν ἐν Κύκλῳ Εὐθειῶν",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_22/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "κβ΄. Ἐννεάγωνον διὰ τῶν ἐν Κύκλῳ Εὐθειῶν (Schöne pp. 60–62):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ κβ΄ — Ἐννεάγωνον διὰ τῶν ἐν Κύκλῳ Εὐθειῶν",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-22-el"
       ]
@@ -1015,10 +1332,17 @@
       "type": "proposition",
       "title": "Prop. I.22: Regular Enneagon via the Table of Chords",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_22/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.22 (Regular Enneagon / 9-gon, Schöne pp. 60–62):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.22: Regular Enneagon via the Table of Chords",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-22"
       ]
@@ -1029,10 +1353,16 @@
       "type": "proposition",
       "title": "Prop. I.23: Regular Decagon over Q(φ)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_23.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.23 (Regular Decagon, Schöne pp. 62–64):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.23: Regular Decagon over Q(φ)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-23"
       ]
@@ -1043,10 +1373,16 @@
       "type": "proposition",
       "title": "Prop. I.24: Regular Hendecagon via the Table of Chords",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_24.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.24 (Regular Hendecagon / 11-gon, Schöne pp. 64–66):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.24: Regular Hendecagon via the Table of Chords",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-24"
       ]
@@ -1057,10 +1393,16 @@
       "type": "proposition",
       "title": "Prop. I.25: Area of a Regular Dodecagon",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_25.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.25 (Regular Dodecagon, Schöne pp. 64–66):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.25: Area of a Regular Dodecagon",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-25"
       ]
@@ -1071,10 +1413,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ κϛ΄ — Κύκλος, Πλινθίδες Ἀρχιμήδους καὶ Ἴτυς",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_26/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "κϛ΄. Κύκλου καὶ Ἴτυος Μέτρησις (Schöne pp. 66–70; fols. 81v–82v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ κϛ΄ — Κύκλος, Πλινθίδες Ἀρχιμήδους καὶ Ἴτυς",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-26-el"
       ]
@@ -1085,10 +1434,17 @@
       "type": "proposition",
       "title": "Prop. I.26: Circle Area, Lost Archimedean Plinthides & Concentric Annulus",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_26/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.26 (Circle, Lost Archimedean Bounds & Concentric Annulus, Schöne pp. 66–70):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.26: Circle Area, Lost Archimedean Plinthides & Concentric Annulus",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-26-33",
         "sec-metrica-i-26"
@@ -1100,10 +1456,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ κζ΄ — Γεωμετρικὴ Πρόοδος ἐν Λόγῳ Τετραπλασίῳ",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_27/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "κζ΄. Γεωμετρικὴ Πρόοδος ἐν Λόγῳ Τετραπλασίῳ (Schöne pp. 70–72):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ κζ΄ — Γεωμετρικὴ Πρόοδος ἐν Λόγῳ Τετραπλασίῳ",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-27-el"
       ]
@@ -1114,10 +1477,17 @@
       "type": "proposition",
       "title": "Prop. I.27: Continued Geometric Progression in Ratio 4 : 1",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_27/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.27 (Geometric Progression in Ratio 4 : 1, Schöne pp. 70–72):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.27: Continued Geometric Progression in Ratio 4 : 1",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-27"
       ]
@@ -1128,10 +1498,16 @@
       "type": "proposition",
       "title": "Prop. I.28: Ancient Trapezoidal Approximation of a Circular Segment",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_28.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.28 (Ancient Circular Segment Rule, Schöne pp. 72–74):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.28: Ancient Trapezoidal Approximation of a Circular Segment",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-28"
       ]
@@ -1142,10 +1518,16 @@
       "type": "proposition",
       "title": "Prop. I.29: Refined Circular Segment Formula with 1/14 Correction",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_29.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.29 (Refined Circular Segment Rule, Schöne pp. 74–76):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.29: Refined Circular Segment Formula with 1/14 Correction",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-29"
       ]
@@ -1156,10 +1538,16 @@
       "type": "proposition",
       "title": "Prop. I.30: Circle Diameter from Chord and Sagitta",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_30.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.30 (Reconstructing the Full Circle, Schöne pp. 76–78):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.30: Circle Diameter from Chord and Sagitta",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-30"
       ]
@@ -1170,10 +1558,16 @@
       "type": "proposition",
       "title": "Prop. I.31: Circular Segment Strictly Exceeds Four-Thirds Inscribed Triangle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_31.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.31 (Archimedean Lower Bound on Circular Segments, Schöne pp. 78–80):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.31: Circular Segment Strictly Exceeds Four-Thirds Inscribed Triangle",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-31"
       ]
@@ -1184,10 +1578,16 @@
       "type": "proposition",
       "title": "Prop. I.32: Circular Segment Greater Than a Semicircle",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_32.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.32 (Major Circular Segment, Schöne p. 78):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.32: Circular Segment Greater Than a Semicircle",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-32"
       ]
@@ -1198,10 +1598,16 @@
       "type": "proposition",
       "title": "Prop. I.33: Circular Sector & Chord-Arc Mensuration",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_33.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.33 (Circular Sector, Schöne p. 80):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.33: Circular Sector & Chord-Arc Mensuration",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-33"
       ]
@@ -1212,10 +1618,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ λδ΄ — Ἔλλειψις καὶ Τομὴ Ὀρθογωνίου Κώνου (λδ΄–λε΄)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_34/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "λδ΄–λε΄. Ἔλλειψις καὶ Τομὴ Ὀρθογωνίου Κώνου (Schöne pp. 80–84; fols. 84v–85v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ λδ΄ — Ἔλλειψις καὶ Τομὴ Ὀρθογωνίου Κώνου (λδ΄–λε΄)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-34-el"
       ]
@@ -1226,10 +1639,17 @@
       "type": "proposition",
       "title": "Prop. I.34: Area of an Ellipse",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_34/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.34 (Area of an Ellipse, Schöne pp. 80–82):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.34: Area of an Ellipse",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-34-39",
         "sec-metrica-i-34"
@@ -1241,10 +1661,16 @@
       "type": "proposition",
       "title": "Prop. I.35: Area of a Parabolic Segment via Archimedes’ Method",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_35.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.35 (Area of a Parabolic Segment, Schöne pp. 82–84):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.35: Area of a Parabolic Segment via Archimedes’ Method",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-35"
       ]
@@ -1255,10 +1681,16 @@
       "type": "proposition",
       "title": "Prop. I.36: Lateral Surface of a Right Cylinder",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_36.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.36 (Right Cylinder Lateral Surface, Schöne pp. 84–86):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.36: Lateral Surface of a Right Cylinder",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-36"
       ]
@@ -1269,10 +1701,16 @@
       "type": "proposition",
       "title": "Prop. I.37: Lateral Surface of a Right Isosceles Cone",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_37.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.37 (Right Isosceles Cone Lateral Surface, Schöne pp. 86–88):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.37: Lateral Surface of a Right Isosceles Cone",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-37"
       ]
@@ -1283,10 +1721,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ λη΄ — Σφαίρας καὶ Τμήματος Σφαίρας Ἐπιφάνεια (λϛ΄–λθ΄)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_38/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "λϛ΄–λθ΄. Κυλίνδρου, Κώνου καὶ Σφαίρας Ἐπιφάνειαι (Schöne pp. 84–90; fols. 85v–87r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ λη΄ — Σφαίρας καὶ Τμήματος Σφαίρας Ἐπιφάνεια (λϛ΄–λθ΄)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-38-el"
       ]
@@ -1297,10 +1742,17 @@
       "type": "proposition",
       "title": "Prop. I.38: Surface Area of a Sphere",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_38/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.38 (Sphere Surface, Schöne pp. 88–90):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.38: Surface Area of a Sphere",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-i-38"
       ]
@@ -1311,10 +1763,16 @@
       "type": "proposition",
       "title": "Prop. I.39: Surface Area of a Spherical Segment (Cap)",
       "url": "https://geometor.github.io/heron/metrica/book_01/prop_39.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition I.39 (Spherical Segment / Cap Surface, Schöne pp. 88–90):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. I.39: Surface Area of a Spherical Segment (Cap)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-i-39"
       ]
@@ -1325,10 +1783,16 @@
       "type": "summary",
       "title": "Metrica Book I — Analytical Summary & Proposition Synopses",
       "url": "https://geometor.github.io/heron/metrica/book_01/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Unit I opens Hero of Alexandria’s Metrica by establishing the epistemological and metrological foundations of Greek mensuration and ascending in nine propositions from the unit square to the universal side-only area law for any triangle:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book I — Analytical Summary & Proposition Synopses",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-i-triangles-summary",
         "unit-book-i-polygons-circles-summary"
@@ -1341,6 +1805,7 @@
       "title": "Metrica Book II: Stereometry, Torus, Vaults & Platonic Solids",
       "url": "https://geometor.github.io/heron/metrica/book_02/",
       "subtitle": "Cones, Cylinders, Frusta, Torus, Method Vaults, Five Regular Solids & Bath Displacement",
+      "kicker": "GEOMETOR • heron",
       "description": "Stereometry and mensuration of solid bodies, Eudoxus and Archimedes, pyramidal and conical frusta, Dionysodorus’s torus theorem, Archimedes’ Method ungula and groin vault, five Platonic solids, and hydrostatic volume measurement.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -1363,10 +1828,16 @@
       "type": "notes",
       "title": "Metrica Book II — Scholarly Commentary & Method Demonstrations",
       "url": "https://geometor.github.io/heron/metrica/book_02/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.13 (Schöne 1903, pp. 126–130; fols. 95v–96r) is one of the jewels recovered when Richard Schöne and Hermann Schöne brought the Codex Constantinopolitanus to light in 1896–1903. Prior to 1896, Dionysodorus of Caunus was…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book II — Scholarly Commentary & Method Demonstrations",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-ii-solids-notes"
       ]
@@ -1377,10 +1848,17 @@
       "type": "translation",
       "title": "Προοίμιον Βιβλίου Β΄ — Εὔδοξος καὶ Ἀρχιμήδης",
       "url": "https://geometor.github.io/heron/metrica/book_02/prooemium/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ΗΡΩΝΟΣ ΜΕΤΡΙΚΩΝ Β. ΠΡΟΟΙΜΙΟΝ (Schöne pp. 90–94; fols. 87r–88r). Ἐν μὲν τῷ πρώτῳ βιβλίῳ τῶν Μετρικῶν ἐδείξαμεν πῶς δεῖ μετρεῖν τάς τε ἐπιπέδους καὶ τὰς μὴ ἐπιπέδους ἐπιφανείας… ἐν δὲ τούτῳ δείξομεν πῶς δεῖ μετρεῖν τὰ στερεὰ σώματα…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Προοίμιον Βιβλίου Β΄ — Εὔδοξος καὶ Ἀρχιμήδης",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "unit-book-ii-solids-el"
       ]
@@ -1391,10 +1869,17 @@
       "type": "section",
       "title": "Book II Preface: Eudoxus & Archimedes in Stereometry",
       "url": "https://geometor.github.io/heron/metrica/book_02/prooemium/",
+      "kicker": "GEOMETOR • heron",
       "description": "Book II, Prooemium (Schöne pp. 90–94; fols. 87r–88r). Having set forth in the First Book the mensuration of planar and curved surfaces, Hero opens the Second Book on solid bodies (στερεὰ σώματα) with a classic historical tribute: before…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Book II Preface: Eudoxus & Archimedes in Stereometry"
+      "image_alt": "Book II Preface: Eudoxus & Archimedes in Stereometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      }
     },
     "metrica/book_02/prop_01": {
       "id": "metrica/book_02/prop_01",
@@ -1402,10 +1887,16 @@
       "type": "proposition",
       "title": "Prop. II.1: Volume of a Right or Oblique Cylinder",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_01.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.1 (Right & Oblique Cylinders, Schöne pp. 94–96):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.1: Volume of a Right or Oblique Cylinder",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-1-10",
         "sec-metrica-ii-1"
@@ -1417,10 +1908,16 @@
       "type": "proposition",
       "title": "Prop. II.2: Volume of a Right or Oblique Cone",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_02.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.2 (Right & Oblique Cones, Schöne pp. 96–98):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.2: Volume of a Right or Oblique Cone",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-2"
       ]
@@ -1431,10 +1928,16 @@
       "type": "proposition",
       "title": "Prop. II.3: Hexagonal & Polygonal Prisms",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_03.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.3 (Polygonal Prisms, Schöne pp. 98–100):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.3: Hexagonal & Polygonal Prisms",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-3"
       ]
@@ -1445,10 +1948,16 @@
       "type": "proposition",
       "title": "Prop. II.4: Pyramids on Triangular & Polygonal Bases",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_04.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.4 (Pyramids, Schöne pp. 100–104):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.4: Pyramids on Triangular & Polygonal Bases",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-4"
       ]
@@ -1459,10 +1968,16 @@
       "type": "proposition",
       "title": "Prop. II.5: Altitude of a Pyramid from Slant Edges",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_05.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.5 (Pyramid Altitude via Slant Edge, Schöne pp. 104–108):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.5: Altitude of a Pyramid from Slant Edges",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-5"
       ]
@@ -1473,10 +1988,16 @@
       "type": "proposition",
       "title": "Prop. II.6: Square Pyramidal Frustum via Mean-Plus-Third-Difference",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_06.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.6 (Square Pyramidal Frustum, Schöne pp. 108–112):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.6: Square Pyramidal Frustum via Mean-Plus-Third-Difference",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-6"
       ]
@@ -1487,10 +2008,16 @@
       "type": "proposition",
       "title": "Prop. II.7: Triangular & Polygonal Pyramidal Frusta",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_07.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.7 (Triangular & Polygonal Frusta, Schöne pp. 112–114):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.7: Triangular & Polygonal Pyramidal Frusta",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-7"
       ]
@@ -1501,10 +2028,16 @@
       "type": "proposition",
       "title": "Prop. II.8: The Bomiskos (Hip-Roof Wedge / Prismatoid)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_08.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.8 (The Βωμίσκος / Hip-Roof Wedge / Prismatoid, Schöne pp. 114–116):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.8: The Bomiskos (Hip-Roof Wedge / Prismatoid)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-8"
       ]
@@ -1515,10 +2048,16 @@
       "type": "proposition",
       "title": "Prop. II.9: Conical Frustum via Mean-Plus-Third-Difference",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_09.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.9 (Circular Conical Frustum, Schöne pp. 116–118):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.9: Conical Frustum via Mean-Plus-Third-Difference",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-9"
       ]
@@ -1529,10 +2068,16 @@
       "type": "proposition",
       "title": "Prop. II.10: Alternative Conical Frustum & Slant-Side Reduction",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_10.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.10 (Conical Frustum from Slant Side, Schöne pp. 118–120):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.10: Alternative Conical Frustum & Slant-Side Reduction",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-10"
       ]
@@ -1543,10 +2088,16 @@
       "type": "proposition",
       "title": "Prop. II.11: Volume of a Sphere (11/21 d³)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_11.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.11 (Volume of a Sphere, Schöne pp. 120–122):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.11: Volume of a Sphere (11/21 d³)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-11-15",
         "sec-metrica-ii-11"
@@ -1558,10 +2109,16 @@
       "type": "proposition",
       "title": "Prop. II.12: Spherical Segment, Vaulted Basin & Apse Niche",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_12.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.12 (Spherical Segment & Basin, Schöne pp. 122–126):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.12: Spherical Segment, Vaulted Basin & Apse Niche",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-12"
       ]
@@ -1572,11 +2129,18 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ ιγ΄ — Σπεῖρα Διονυσοδώρου (Περὶ τῆς Σπείρας)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_13/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ιγ΄. Ἡ Περὶ τῆς Σπείρας Μέτρησις (Schöne pp. 126–130; fols. 95v–96r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
       "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-13-el"
       ]
@@ -1587,11 +2151,18 @@
       "type": "proposition",
       "title": "Prop. II.13: Dionysodorus’s Torus Theorem (Σπεῖρα)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_13/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.13 — Dionysodorus’s Torus Theorem (Περὶ τῆς σπείρας, Schöne pp. 126–130; fols. 95v–96r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
       "image_alt": "Hero Metrica II.13 — Meridian Section of Dionysodorus's Torus (R = 14, r = 6)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-13"
       ]
@@ -1602,10 +2173,16 @@
       "type": "proposition",
       "title": "Prop. II.14: Cylindrical Ungula (Hoof) via Archimedes’ Method",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_14.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.14 (Cylindrical Hoof / Ungula, Schöne pp. 130–131; fol. 96v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.14: Cylindrical Ungula (Hoof) via Archimedes’ Method",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-14"
       ]
@@ -1616,10 +2193,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ ιε΄ — Καμάρα ἐκ Δύο Κυλίνδρων (Ἐφοδικὸν Ἀρχιμήδους)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_15/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ιδ΄–ιε΄. Τμῆμα Κυλίνδρου καὶ Καμάρα ἐκ δύο Κυλίνδρων (Schöne pp. 130–132; fols. 96v–97r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ ιε΄ — Καμάρα ἐκ Δύο Κυλίνδρων (Ἐφοδικὸν Ἀρχιμήδους)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-15-el"
       ]
@@ -1630,10 +2214,17 @@
       "type": "proposition",
       "title": "Prop. II.15: Bicylinder Groin Vault via Archimedes’ Method",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_15/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.15 (Intersection of Two Perpendicular Equal Cylinders — Groin Vault / Steinmetz Solid, Schöne pp. 131–132; fol. 97r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.15: Bicylinder Groin Vault via Archimedes’ Method",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-15"
       ]
@@ -1644,10 +2235,16 @@
       "type": "proposition",
       "title": "Prop. II.16: Volume of a Regular Tetrahedron",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_16.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.16 (Regular Tetrahedron / Pyramid, Schöne pp. 132–134; fol. 97r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.16: Volume of a Regular Tetrahedron",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-16-20",
         "sec-metrica-ii-16"
@@ -1659,10 +2256,16 @@
       "type": "proposition",
       "title": "Prop. II.17: Volume of a Regular Octahedron",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_17.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.17 (Regular Octahedron, Schöne pp. 134–135; fol. 97v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.17: Volume of a Regular Octahedron",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-17"
       ]
@@ -1673,10 +2276,16 @@
       "type": "proposition",
       "title": "Prop. II.18: Volume of a Regular Icosahedron over Q(φ)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_18.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.18 (Regular Icosahedron, Schöne pp. 135–136; fol. 98r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.18: Volume of a Regular Icosahedron over Q(φ)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-18"
       ]
@@ -1687,10 +2296,16 @@
       "type": "proposition",
       "title": "Prop. II.19: Volume of a Regular Dodecahedron over Q(φ)",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_19.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.19 (Regular Dodecahedron, Schöne pp. 136–138; fol. 98v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.19: Volume of a Regular Dodecahedron over Q(φ)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-19"
       ]
@@ -1701,10 +2316,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ κ΄ — Μέτρησις Ἀκανονίστων Στερεῶν Σωμάτων",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_20/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "κ΄. Πέντε Στερεὰ Σχήματα Πλάτωνος καὶ Ἀκανόνιστα Σώματα (Schöne pp. 138–140; fols. 99r–99v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ κ΄ — Μέτρησις Ἀκανονίστων Στερεῶν Σωμάτων",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-20-el"
       ]
@@ -1715,10 +2337,17 @@
       "type": "proposition",
       "title": "Prop. II.20: Measuring Any Irregular Solid Body",
       "url": "https://geometor.github.io/heron/metrica/book_02/prop_20/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition II.20 (Measuring Any Irregular Solid Body, Schöne pp. 138–140; fols. 99r–99v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. II.20: Measuring Any Irregular Solid Body",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-ii-20"
       ]
@@ -1729,10 +2358,16 @@
       "type": "summary",
       "title": "Metrica Book II — Analytical Summary & Stereometric Table",
       "url": "https://geometor.github.io/heron/metrica/book_02/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Book II advances from two-dimensional surfaces to three-dimensional solid capacities measured in unit cubes:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book II — Analytical Summary & Stereometric Table",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-ii-solids-summary"
       ]
@@ -1744,6 +2379,7 @@
       "title": "Metrica Book III: Proportional Divisions of Figures",
       "url": "https://geometor.github.io/heron/metrica/book_03/",
       "subtitle": "Dividing Triangles, Trapezia, Quadrilaterals, Cones, Spheres & Cube-Root Extraction",
+      "kicker": "GEOMETOR • heron",
       "description": "Division of plane and solid figures in given ratios, distributive justice, Euclidean divisions, cevian cuts, exterior-point division via hyperbolic excess, and Hero’s cube root algorithm.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -1766,10 +2402,16 @@
       "type": "notes",
       "title": "Metrica Book III — Scholarly Commentary & Algorithmic Notes",
       "url": "https://geometor.github.io/heron/metrica/book_03/notes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proclus (In Euclidem, Friedlein p. 69) records that Euclid composed a dedicated treatise On Divisions (Περὶ διαιρέσεων βιβλίον), lost in Greek but partially preserved in a 10th-century Arabic compendium by al-Sijzī (published by Woepcke…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book III — Scholarly Commentary & Algorithmic Notes",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-iii-divisions-notes"
       ]
@@ -1780,10 +2422,17 @@
       "type": "translation",
       "title": "Προοίμιον Βιβλίου Γ΄ — Ἀναλογία καὶ Δικαιοσύνη",
       "url": "https://geometor.github.io/heron/metrica/book_03/prooemium/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "ΗΡΩΝΟΣ ΜΕΤΡΙΚΩΝ Γ. ΠΡΟΟΙΜΙΟΝ (Schöne pp. 140–142; fol. 99v).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Προοίμιον Βιβλίου Γ΄ — Ἀναλογία καὶ Δικαιοσύνη",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "unit-book-iii-divisions-el"
       ]
@@ -1794,10 +2443,17 @@
       "type": "section",
       "title": "Book III Preface: Geometric Proportion, Distributive Justice & the Millet-Seed",
       "url": "https://geometor.github.io/heron/metrica/book_03/prooemium/",
+      "kicker": "GEOMETOR • heron",
       "description": "Book III, Prooemium (Schöne pp. 140–142; fol. 99v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Book III Preface: Geometric Proportion, Distributive Justice & the Millet-Seed",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-prooemium"
       ]
@@ -1808,11 +2464,18 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς ἐν Λόγῳ ε΄ πρὸς γ΄",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_01/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "α΄. Διαίρεσις ἀπὸ Κορυφῆς ἐν Λόγῳ ε΄ πρὸς γ΄ (Schöne p. 142; fol. 100r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
       "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-1-el"
       ]
@@ -1823,11 +2486,18 @@
       "type": "proposition",
       "title": "Prop. III.1: Dividing a Triangle from a Vertex in Ratio 5 : 3",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_01/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.1 (Division from a Vertex in Ratio 5 : 3, Schöne p. 142; fol. 100r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
       "image_alt": "Hero Metrica III.1 and III.2 — Vertex Division (5:3) and Parallel Mean-Proportional Division (3:1) on (13, 14, 15)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-1-3",
         "sec-metrica-iii-1"
@@ -1839,11 +2509,18 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ β΄ — Διαίρεσις Τριγώνου Παραλλήλῳ τῇ Βάσει",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_02/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "β΄. Διαίρεσις Εὐθείᾳ Παραλλήλῳ τῇ Βάσει (Schöne pp. 142–144; fol. 100v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
       "image_alt": "Μετρικῶν Γ΄ β΄ — Διαίρεσις Τριγώνου Παραλλήλῳ τῇ Βάσει",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-2-el"
       ]
@@ -1854,11 +2531,18 @@
       "type": "proposition",
       "title": "Prop. III.2: Dividing a Triangle Parallel to Base in Ratio 3 : 1",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_02/",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.2 (Division by a Line Parallel to the Base in Ratio 3 : 1, Schöne pp. 142–144; fol. 100v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
       "image_alt": "Hero Metrica III.1 and III.2 — Vertex Division (5:3) and Parallel Mean-Proportional Division (3:1) on (13, 14, 15)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-2"
       ]
@@ -1869,10 +2553,16 @@
       "type": "proposition",
       "title": "Prop. III.3: Dividing a Triangle from an Arbitrary Side Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_03.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.3 (Division from an Arbitrary Point on a Side, Schöne pp. 144–146):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.3: Dividing a Triangle from an Arbitrary Side Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-3"
       ]
@@ -1883,10 +2573,16 @@
       "type": "proposition",
       "title": "Prop. III.4: Dividing a Trapezium from a Vertex or Base Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_04.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proceeding from triangles to trapezia and quadrilaterals (cf. Euclid, On Divisions of Figures):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.4: Dividing a Trapezium from a Vertex or Base Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-4-19",
         "sec-metrica-iii-4"
@@ -1898,10 +2594,16 @@
       "type": "proposition",
       "title": "Prop. III.5: Parallel Cut of a Trapezium via Weighted RMS",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_05.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.5 (Parallel Cut of a Trapezium, Schöne pp. 148–152):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.5: Parallel Cut of a Trapezium via Weighted RMS",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-5"
       ]
@@ -1912,10 +2614,16 @@
       "type": "proposition",
       "title": "Prop. III.6: Dividing a Quadrilateral from a Vertex",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_06.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.6 (Quadrilateral Division from a Vertex, Schöne pp. 152–154):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.6: Dividing a Quadrilateral from a Vertex",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-6"
       ]
@@ -1926,10 +2634,16 @@
       "type": "proposition",
       "title": "Prop. III.7: Dividing a Quadrilateral Parallel to a Side",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_07.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.7 (Quadrilateral Division Parallel to a Given Side, Schöne pp. 154–158):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.7: Dividing a Quadrilateral Parallel to a Side",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-7"
       ]
@@ -1940,10 +2654,16 @@
       "type": "proposition",
       "title": "Prop. III.8: Dividing a Quadrilateral from a Side Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_08.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.8 (Quadrilateral Division from a Side Point, Schöne pp. 158–160):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.8: Dividing a Quadrilateral from a Side Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-8"
       ]
@@ -1954,10 +2674,16 @@
       "type": "proposition",
       "title": "Prop. III.9: Dividing a Circle & Concentric Ring (Annulus)",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_09.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.9 (Dividing a Circle & Concentric Ring, Schöne pp. 160–162):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.9: Dividing a Circle & Concentric Ring (Annulus)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-9"
       ]
@@ -1968,10 +2694,16 @@
       "type": "proposition",
       "title": "Prop. III.10: Dividing a Triangle Through an Exterior Point (I)",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_10.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.10 (Exterior-Point Division of a Triangle, Schöne pp. 162–164):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.10: Dividing a Triangle Through an Exterior Point (I)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-10"
       ]
@@ -1982,10 +2714,16 @@
       "type": "proposition",
       "title": "Prop. III.11: Dividing a Triangle Through an Exterior Point (II)",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_11.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.11 (Exterior-Point Division — Angle Sector Case, Schöne pp. 164–166):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.11: Dividing a Triangle Through an Exterior Point (II)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-11"
       ]
@@ -1996,10 +2734,16 @@
       "type": "proposition",
       "title": "Prop. III.12: Dividing a Triangle Through an Exterior Point (III)",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_12.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.12 (Exterior-Point Division — Diorismos & Minimum Area, Schöne pp. 166–168):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.12: Dividing a Triangle Through an Exterior Point (III)",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-12"
       ]
@@ -2010,10 +2754,16 @@
       "type": "proposition",
       "title": "Prop. III.13: Dividing a Trapezium Through an Exterior Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_13.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.13 (Exterior-Point Division of a Trapezium, Schöne pp. 168–169):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.13: Dividing a Trapezium Through an Exterior Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-13"
       ]
@@ -2024,10 +2774,16 @@
       "type": "proposition",
       "title": "Prop. III.14: Dividing a Quadrilateral Through an Exterior Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_14.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.14 (Exterior-Point Division of a Quadrilateral, Schöne pp. 169–170):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.14: Dividing a Quadrilateral Through an Exterior Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-14"
       ]
@@ -2038,10 +2794,16 @@
       "type": "proposition",
       "title": "Prop. III.15: Dividing a Polygon from a Vertex",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_15.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.15 (Polygon Division from a Vertex, Schöne pp. 170–171):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.15: Dividing a Polygon from a Vertex",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-15"
       ]
@@ -2052,10 +2814,16 @@
       "type": "proposition",
       "title": "Prop. III.16: Dividing a Polygon from a Boundary Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_16.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.16 (Polygon Division from a Side Point, Schöne p. 171):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.16: Dividing a Polygon from a Boundary Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-16"
       ]
@@ -2066,10 +2834,16 @@
       "type": "proposition",
       "title": "Prop. III.17: Dividing a Polygon Parallel to a Given Line",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_17.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.17 (Parallel Polygon Division, Schöne pp. 171–172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.17: Dividing a Polygon Parallel to a Given Line",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-17"
       ]
@@ -2080,10 +2854,16 @@
       "type": "proposition",
       "title": "Prop. III.18: Dividing a Polygon Through an Interior Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_18.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.18 (Interior-Point Polygon Division, Schöne p. 172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.18: Dividing a Polygon Through an Interior Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-18"
       ]
@@ -2094,10 +2874,16 @@
       "type": "proposition",
       "title": "Prop. III.19: Dividing a Polygon Through an Exterior Point",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_19.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.19 (Exterior-Point Polygon Division, Schöne p. 172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.19: Dividing a Polygon Through an Exterior Point",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-19"
       ]
@@ -2108,10 +2894,17 @@
       "type": "translation",
       "title": "ΠΡΟΤΑΣΙΣ κ΄ — Κυβικὴ Πλευρὰ τῶν ρ΄ (∛100 ≈ 4 9/14)",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_20/el.html",
+      "kicker": "GEOMETOR • heron",
       "description": "κ΄. Εὕρεσις Κυβικῆς Πλευρᾶς τῶν ρ΄ [∛100 ≈ 4 9/14] (Schöne pp. 176–178; fol. 106r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "ΠΡΟΤΑΣΙΣ κ΄ — Κυβικὴ Πλευρὰ τῶν ρ΄ (∛100 ≈ 4 9/14)",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-20-el"
       ]
@@ -2122,10 +2915,17 @@
       "type": "proposition",
       "title": "Prop. III.20: Dividing a Pyramid or Cone & Hero’s Cube-Root Algorithm",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_20/",
+      "kicker": "GEOMETOR • heron",
       "description": "Ascending from two-dimensional area divisions (governed by duplicate ratios and square roots) to three-dimensional solid divisions (governed by triplicate ratios [XII.12] and cube roots):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.20: Dividing a Pyramid or Cone & Hero’s Cube-Root Algorithm",
+      "facets": {
+        "languages": [
+          "English",
+          "Greek"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-20-23",
         "sec-metrica-iii-20"
@@ -2137,10 +2937,16 @@
       "type": "proposition",
       "title": "Prop. III.21: Dividing a Pyramidal Frustum Parallel to Its Bases",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_21.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.21 (Dividing a Pyramidal Frustum, Schöne pp. 178–180):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.21: Dividing a Pyramidal Frustum Parallel to Its Bases",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-21"
       ]
@@ -2151,10 +2957,16 @@
       "type": "proposition",
       "title": "Prop. III.22: Dividing a Conical Frustum Parallel to Its Bases",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_22.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.22 (Dividing a Conical Frustum, Schöne pp. 180–182):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.22: Dividing a Conical Frustum Parallel to Its Bases",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-22"
       ]
@@ -2165,10 +2977,16 @@
       "type": "proposition",
       "title": "Prop. III.23: Dividing a Sphere in a Given Ratio",
       "url": "https://geometor.github.io/heron/metrica/book_03/prop_23.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proposition III.23 (Dividing a Sphere by a Plane, Schöne pp. 182–184; fol. 107v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Prop. III.23: Dividing a Sphere in a Given Ratio",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "sec-metrica-iii-23"
       ]
@@ -2179,10 +2997,16 @@
       "type": "summary",
       "title": "Metrica Book III — Analytical Summary & Division Synopsis",
       "url": "https://geometor.github.io/heron/metrica/book_03/summary.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Whereas Books I and II compute a scalar measure (area or volume) from given dimensions, Book III solves the inverse constructive problem: given a figure and a target ratio m : n, construct the dividing line or plane with zero geometric…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Metrica Book III — Analytical Summary & Division Synopsis",
+      "facets": {
+        "languages": [
+          "English"
+        ]
+      },
       "labels": [
         "unit-book-iii-divisions-summary"
       ]
@@ -2194,7 +3018,7 @@
       "title": "Metrica",
       "url": "https://geometor.github.io/heron/metrica/",
       "subtitle": "Books I, II & III — Hero of Alexandria (ed. Hermann Schöne, 1903)",
-      "kicker": "Schöne Edition · 1903 · 3 Books · 82 Propositions",
+      "kicker": "GEOMETOR • heron",
       "hero_kicker": "Schöne Edition · 1903 · 3 Books · 82 Propositions",
       "description": "Heron’s three-book masterwork on the measurement of plane figures, stereometric surfaces and volumes (including Dionysodorus’s torus).",
       "description_source": "meta",
@@ -2207,7 +3031,11 @@
         "year_sort": 60,
         "year_label": "ca. 60 CE",
         "year_display": "ca. 60 CE",
-        "edition_year": "1903"
+        "edition_year": "1903",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "heron-codex-index",
@@ -2221,11 +3049,16 @@
       "title": "Ἥρωνος Ἀλεξανδρέως Μετρικά",
       "url": "https://geometor.github.io/heron/metrica/title-el.html",
       "subtitle": "Βιβλία Α΄, Β΄, Γ΄ (ed. H. Schöne, 1903)",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Ἥρωνος Ἀλεξανδρέως Μετρικά",
       "facets": {
-        "author": "Ἥρων ὁ Ἀλεξανδρεύς"
+        "author": "Ἥρων ὁ Ἀλεξανδρεύς",
+        "languages": [
+          "English",
+          "Greek"
+        ]
       },
       "labels": [
         "metrica-title-el"
@@ -2237,6 +3070,7 @@
       "type": "article",
       "title": "geometor.heron.cli",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/cli/",
+      "kicker": "GEOMETOR • heron",
       "description": "Command-line interface for geometor.heron.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2248,6 +3082,7 @@
       "type": "article",
       "title": "geometor.heron.compile_codex",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/compile_codex/",
+      "kicker": "GEOMETOR • heron",
       "description": "Deterministic apparatus compiler and 4-Track Book Codex verifier for geometor.heron.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2259,6 +3094,7 @@
       "type": "article",
       "title": "geometor.heron.concordance",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/concordance/",
+      "kicker": "GEOMETOR • heron",
       "description": "Codex unit specifications, provenance manifest checks, and cross-corpus concordance.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2270,6 +3106,7 @@
       "type": "article",
       "title": "geometor.heron.constructions",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/constructions/",
+      "kicker": "GEOMETOR • heron",
       "description": "Exact symbolic geometric constructions for Hero of Alexandria in geometor.model.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2281,6 +3118,7 @@
       "type": "article",
       "title": "geometor.heron.mensuration",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/mensuration/",
+      "kicker": "GEOMETOR • heron",
       "description": "Exact symbolic mensuration formulas and rational approximations from Hero’s Metrica.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2292,6 +3130,7 @@
       "type": "article",
       "title": "geometor.heron.render",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/render/",
+      "kicker": "GEOMETOR • heron",
       "description": "Publication-grade interactive .euclid-graphic SVG renderer for geometor.heron.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2303,6 +3142,7 @@
       "type": "article",
       "title": "geometor.heron.sphinx_ext",
       "url": "https://geometor.github.io/heron/modules/api/geometor/heron/sphinx_ext/",
+      "kicker": "GEOMETOR • heron",
       "description": "Runtime Sphinx & photon-platform/publish integration for geometor.heron.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2314,6 +3154,7 @@
       "type": "person",
       "title": "Al Biruni",
       "url": "https://geometor.github.io/heron/people/al-biruni.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Abū Rayḥān al-Bīrūnī — 973–1048 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2328,6 +3169,7 @@
       "type": "person",
       "title": "Archimedes",
       "url": "https://geometor.github.io/heron/people/archimedes.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Archimedes of Syracuse (Ἀρχιμήδης ὁ Συρακούσιος) — c. 287–212 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2347,6 +3189,7 @@
       "type": "person",
       "title": "Aristotle",
       "url": "https://geometor.github.io/heron/people/aristotle.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Aristotle of Stagira (Ἀριστοτέλης ὁ Σταγειρίτης) — 384–322 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2366,6 +3209,7 @@
       "type": "person",
       "title": "Dionysodorus",
       "url": "https://geometor.github.io/heron/people/dionysodorus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Dionysodorus of Caunos (or Melos) (Διονυσόδωρος) — fl. c. 200 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2383,6 +3227,7 @@
       "type": "person",
       "title": "Euclid",
       "url": "https://geometor.github.io/heron/people/euclid.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Euclid of Alexandria (Εὐκλείδης ὁ Ἀλεξανδρεύς) — fl. c. 300 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2402,6 +3247,7 @@
       "type": "person",
       "title": "Eudoxus",
       "url": "https://geometor.github.io/heron/people/eudoxus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Eudoxus of Cnidus (Εὔδοξος ὁ Κνίδιος) — c. 390–337 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2419,6 +3265,7 @@
       "type": "person",
       "title": "Eupalinus",
       "url": "https://geometor.github.io/heron/people/eupalinus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Eupalinus of Megara (Εὐπαλῖνος ὁ Μεγαρεύς) — fl. c. 530 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2436,6 +3283,7 @@
       "type": "person",
       "title": "Eutocius",
       "url": "https://geometor.github.io/heron/people/eutocius.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Eutocius of Ascalon (Εὐτόκιος ὁ Ἀσκαλωνίτης) — c. 480–540 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2453,6 +3301,7 @@
       "type": "person",
       "title": "Heath",
       "url": "https://geometor.github.io/heron/people/heath.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Sir Thomas Little Heath — 1861–1940",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2467,6 +3316,7 @@
       "type": "person",
       "title": "Heiberg",
       "url": "https://geometor.github.io/heron/people/heiberg.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Johan Ludvig Heiberg — 1854–1928",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2481,6 +3331,7 @@
       "type": "person",
       "title": "Hero",
       "url": "https://geometor.github.io/heron/people/hero.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Hero (Heron) of Alexandria (Ἥρων ὁ Ἀλεξανδρεύς) — fl. c. 60 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2500,6 +3351,7 @@
       "type": "person",
       "title": "Hipparchus",
       "url": "https://geometor.github.io/heron/people/hipparchus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Hipparchus of Nicaea (Ἵππαρχος ὁ Νικαεύς) — c. 190–120 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2517,6 +3369,7 @@
       "type": "person",
       "title": "Hultsch",
       "url": "https://geometor.github.io/heron/people/hultsch.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Friedrich Otto Hultsch — 1833–1906",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2531,6 +3384,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/heron/people/",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "People",
@@ -2545,6 +3399,7 @@
       "type": "person",
       "title": "Moerbeke",
       "url": "https://geometor.github.io/heron/people/moerbeke.html",
+      "kicker": "GEOMETOR • heron",
       "description": "William of Moerbeke — c. 1215–1286 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2559,6 +3414,7 @@
       "type": "person",
       "title": "Neugebauer",
       "url": "https://geometor.github.io/heron/people/neugebauer.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Otto Neugebauer — 1899–1990",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2573,6 +3429,7 @@
       "type": "person",
       "title": "Olympiodorus",
       "url": "https://geometor.github.io/heron/people/olympiodorus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Olympiodorus the Younger (Ὀλυμπιόδωρος) — c. 495–570 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2590,6 +3447,7 @@
       "type": "person",
       "title": "Pappus",
       "url": "https://geometor.github.io/heron/people/pappus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Pappus of Alexandria (Πάππος ὁ Ἀλεξανδρεύς) — fl. c. 320–340 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2609,6 +3467,7 @@
       "type": "person",
       "title": "Plato",
       "url": "https://geometor.github.io/heron/people/plato.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Plato (Πλάτων) — 427–347 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2628,6 +3487,7 @@
       "type": "person",
       "title": "Posidonius",
       "url": "https://geometor.github.io/heron/people/posidonius.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Posidonius of Apamea (Ποσειδώνιος ὁ Ἀπαμεύς) — c. 135–51 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2645,6 +3505,7 @@
       "type": "person",
       "title": "Proclus",
       "url": "https://geometor.github.io/heron/people/proclus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Proclus Diadochus (Πρόκλος ὁ Διάδοχος) — 412–485 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2664,6 +3525,7 @@
       "type": "person",
       "title": "Ptolemy",
       "url": "https://geometor.github.io/heron/people/ptolemy.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Claudius Ptolemy (Κλαύδιος Πτολεμαῖος) — c. 100–170 CE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2683,6 +3545,7 @@
       "type": "person",
       "title": "Schmidt",
       "url": "https://geometor.github.io/heron/people/schmidt.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Wilhelm Schmidt — 1862–1905",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2697,6 +3560,7 @@
       "type": "person",
       "title": "Schoene",
       "url": "https://geometor.github.io/heron/people/schoene.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Hermann Schöne — 1870–1941",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2711,6 +3575,7 @@
       "type": "person",
       "title": "Schoene Richard",
       "url": "https://geometor.github.io/heron/people/schoene-richard.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Richard Schöne — 1840–1922",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2725,6 +3590,7 @@
       "type": "person",
       "title": "Theaetetus",
       "url": "https://geometor.github.io/heron/people/theaetetus.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Theaetetus of Athens (Θεαίτητος ὁ Ἀθηναῖος) — c. 417–369 BCE",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2742,6 +3608,7 @@
       "type": "person",
       "title": "Wildberger",
       "url": "https://geometor.github.io/heron/people/wildberger.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Norman J. Wildberger — b. 1955",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2760,6 +3627,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/heron/sources/",
+      "kicker": "GEOMETOR • heron",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Sources",
@@ -2773,6 +3641,7 @@
       "type": "source_record",
       "title": "Heronis Alexandrini Opera (Metrica, Dioptra, Catoptrica, Definitiones)",
       "url": "https://geometor.github.io/heron/sources/schoene-1903-heron-metrica.html",
+      "kicker": "GEOMETOR • heron",
       "description": "Teubner Greek e-texts (Metrica 1903, Dioptra 1903, Catoptrica 1900, Definitiones 1864).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
@@ -2798,6 +3667,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/heron/usage/",
+      "kicker": "GEOMETOR • heron",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
