@@ -41,3 +41,4 @@ resources/pdfs/
 resources/scans/
 resources/**/*.png
 scratch/
+docsrc/_static/social/*.png.sha
