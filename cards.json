@@ -3984,12 +3984,60 @@
         "person-wildberger"
       ]
     },
-    "sources/heiberg-1912": {
-      "id": "sources/heiberg-1912",
-      "docname": "sources/heiberg-1912",
+    "sources/catoptrica/index": {
+      "id": "sources/catoptrica/index",
+      "docname": "sources/catoptrica/index",
+      "type": "source_record",
+      "title": "Catoptrics — Sources & Build",
+      "url": "https://geometor.github.io/heron/sources/catoptrica/",
+      "kicker": "GEOMETOR • heron",
+      "description": "Formulates the earliest variational principle in mathematical physics, deducing the law of equal reflection angles from the postulate that nature acts along the shortest path.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image": "https://geometor.github.io/heron/_static/figures/catoptrica-reflection.svg",
+      "image_alt": "Catoptrics — Sources & Build",
+      "facets": {
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
+      },
+      "labels": [
+        "sources-catoptrica"
+      ]
+    },
+    "sources/catoptrica/schmidt-1900": {
+      "id": "sources/catoptrica/schmidt-1900",
+      "docname": "sources/catoptrica/schmidt-1900",
+      "type": "source_record",
+      "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "url": "https://geometor.github.io/heron/sources/catoptrica/schmidt-1900.html",
+      "kicker": "GEOMETOR • heron",
+      "description": "Wilhelm Schmidt & Ludwig Nix (eds.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica (Leipzig: B. G. Teubner, pp. 301–373) [1900] Key: schmidt:1900 Critical edition of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "facets": {
+        "author": "Wilhelm Schmidt & Ludwig Nix (eds.)",
+        "year": "1269",
+        "year_sort": 1269,
+        "year_display": "1269",
+        "edition_year": "1900"
+      },
+      "bib": {
+        "citation_key": "schmidt_1900"
+      },
+      "labels": [
+        "cite-schmidt-1900"
+      ]
+    },
+    "sources/definitiones/heiberg-1912": {
+      "id": "sources/definitiones/heiberg-1912",
+      "docname": "sources/definitiones/heiberg-1912",
       "type": "source_record",
       "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus",
-      "url": "https://geometor.github.io/heron/sources/heiberg-1912.html",
+      "url": "https://geometor.github.io/heron/sources/definitiones/heiberg-1912.html",
       "kicker": "GEOMETOR • heron",
       "description": "Johan Ludvig Heiberg (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus (Leipzig: B. G. Teubner, §§1–138) [1912] Key: heiberg:1912 Teubner standard…",
       "description_source": "meta",
@@ -4007,6 +4055,52 @@
       },
       "labels": [
         "cite-heiberg-1912"
+      ]
+    },
+    "sources/definitiones/index": {
+      "id": "sources/definitiones/index",
+      "docname": "sources/definitiones/index",
+      "type": "source_record",
+      "title": "Definitions — Sources & Build",
+      "url": "https://geometor.github.io/heron/sources/definitiones/",
+      "kicker": "GEOMETOR • heron",
+      "description": "A philosophical primer enriching Euclid’s static boundaries with kinematic generation, rigid-motion symmetry.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image": "https://geometor.github.io/heron/_static/figures/heronian-golden-gnomon.svg",
+      "image_alt": "Definitions — Sources & Build",
+      "facets": {
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
+      },
+      "labels": [
+        "sources-definitiones"
+      ]
+    },
+    "sources/dioptra/index": {
+      "id": "sources/dioptra/index",
+      "docname": "sources/dioptra/index",
+      "type": "source_record",
+      "title": "On the Dioptra — Sources & Build",
+      "url": "https://geometor.github.io/heron/sources/dioptra/",
+      "kicker": "GEOMETOR • heron",
+      "description": "Describes the ancient precision sighting instrument and its application to surveying, astronomical alignment, and excavating a straight tunnel simultaneously from opposite sides of a mountain.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
+      "image": "https://geometor.github.io/heron/_static/figures/dioptra-mountain-tunnel.svg",
+      "image_alt": "On the Dioptra — Sources & Build",
+      "facets": {
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
+      },
+      "labels": [
+        "sources-dioptra"
       ]
     },
     "sources/hultsch-1864": {
@@ -4040,7 +4134,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/heron/sources/",
       "kicker": "GEOMETOR • heron",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
@@ -4071,37 +4166,35 @@
         "cite-kimberling-etc"
       ]
     },
-    "sources/schmidt-1900": {
-      "id": "sources/schmidt-1900",
-      "docname": "sources/schmidt-1900",
+    "sources/metrica/index": {
+      "id": "sources/metrica/index",
+      "docname": "sources/metrica/index",
       "type": "source_record",
-      "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
-      "url": "https://geometor.github.io/heron/sources/schmidt-1900.html",
+      "title": "Metrica — Sources & Build",
+      "url": "https://geometor.github.io/heron/sources/metrica/",
       "kicker": "GEOMETOR • heron",
-      "description": "Wilhelm Schmidt & Ludwig Nix (eds.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica (Leipzig: B. G. Teubner, pp. 301–373) [1900] Key: schmidt:1900 Critical edition of…",
+      "description": "Heron’s three-book masterwork on the measurement of plane figures, stereometric surfaces and volumes (including Dionysodorus’s torus).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Metrica — Sources & Build",
       "facets": {
-        "author": "Wilhelm Schmidt & Ludwig Nix (eds.)",
-        "year": "1269",
-        "year_sort": 1269,
-        "year_display": "1269",
-        "edition_year": "1900"
-      },
-      "bib": {
-        "citation_key": "schmidt_1900"
+        "author": "Heron of Alexandria",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE"
       },
       "labels": [
-        "cite-schmidt-1900"
+        "sources-metrica"
       ]
     },
-    "sources/schoene-1903": {
-      "id": "sources/schoene-1903",
-      "docname": "sources/schoene-1903",
+    "sources/metrica/schoene-1903": {
+      "id": "sources/metrica/schoene-1903",
+      "docname": "sources/metrica/schoene-1903",
       "type": "source_record",
       "title": "Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica",
-      "url": "https://geometor.github.io/heron/sources/schoene-1903.html",
+      "url": "https://geometor.github.io/heron/sources/metrica/schoene-1903.html",
       "kicker": "GEOMETOR • heron",
       "description": "Hermann Schöne (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica (Leipzig: B. G. Teubner, pp. 2–315) [1903] Key: schoene:1903 Editio princeps of…",
       "description_source": "meta",
@@ -4423,12 +4516,16 @@
     "person-schoene-richard": "people/schoene-richard",
     "person-theaetetus": "people/theaetetus",
     "person-wildberger": "people/wildberger",
-    "cite-heiberg-1912": "sources/heiberg-1912",
+    "sources-catoptrica": "sources/catoptrica/index",
+    "cite-schmidt-1900": "sources/catoptrica/schmidt-1900",
+    "cite-heiberg-1912": "sources/definitiones/heiberg-1912",
+    "sources-definitiones": "sources/definitiones/index",
+    "sources-dioptra": "sources/dioptra/index",
     "cite-hultsch-1864": "sources/hultsch-1864",
     "sources": "sources/index",
     "cite-kimberling-etc": "sources/kimberling-etc",
-    "cite-schmidt-1900": "sources/schmidt-1900",
-    "cite-schoene-1903": "sources/schoene-1903",
+    "sources-metrica": "sources/metrica/index",
+    "cite-schoene-1903": "sources/metrica/schoene-1903",
     "source-schoene-1903-heron-metrica": "sources/schoene-1903-heron-metrica",
     "usage": "usage/index"
   }
