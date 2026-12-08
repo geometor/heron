@@ -1,5 +1,5 @@
 :order: 30
-:type: book
+:type: section
 :layout: book
 :canonical_id: Metrica III
 :book_subtitle: Dividing Triangles, Trapezia, Quadrilaterals, Cones, Spheres & Cube-Root Extraction

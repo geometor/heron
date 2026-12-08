@@ -16,6 +16,7 @@
 :kicker: Schmidt Edition · 1900 · Variational Optics
 :description: Formulates the earliest variational principle in mathematical physics, deducing the law of equal reflection angles from the postulate that nature acts along the shortest path.
 :card_image: _static/figures/catoptrica-reflection.svg
+:media_style: vector
 
 .. _catoptrica-index:
 

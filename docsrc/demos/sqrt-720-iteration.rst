@@ -1,3 +1,7 @@
+:order: 2
+:kicker: Metrica I.8 · Rational Convergents
+:description: Babylonian-Heronian exact rational square-root iteration for sqrt(720) = 12*sqrt(5) on the (7, 8, 9) triangle.
+
 .. _demo-sqrt-720-iteration:
 
 Iterative Square-Root Extraction on √720 (Metrica I.8)

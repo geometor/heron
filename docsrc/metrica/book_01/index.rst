@@ -1,5 +1,5 @@
 :order: 10
-:type: book
+:type: section
 :layout: book
 :canonical_id: Metrica I
 :book_subtitle: Triangles, Heron's Formula, Polygons via φ, Circles, Annulus, Conics & Curved Surfaces

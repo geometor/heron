@@ -15,6 +15,7 @@
 :kicker: Schöne Edition · 1903 · 3 Books · 82 Propositions
 :description: Heron's three-book masterwork on the measurement of plane figures, stereometric surfaces and volumes (including Dionysodorus's torus).
 :card_image: _static/figures/heron-i8-incircle.svg
+:media_style: vector
 
 .. _heron-codex-index:
 .. _metrica-index:

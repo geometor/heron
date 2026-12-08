@@ -1,3 +1,7 @@
+:order: 1
+:kicker: Metrica I.8 · Q on (13, 14, 15)
+:description: Exact compass-and-straightedge synthetic proof of Heron's formula, incircle cyclic quadrilateral CHBL, and Quadrea A = 16 Delta^2.
+
 .. _demo-heron-formula-proof:
 
 Heron's Formula Synthetic Proof & Quadrea (Metrica I.8)

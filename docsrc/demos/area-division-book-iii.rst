@@ -1,3 +1,7 @@
+:order: 4
+:kicker: Metrica III · Mean-Proportional Cut
+:description: Exact area-bisection line parallel to a triangle base over Q(sqrt(3)) alongside Hero's cube-root approximation.
+
 .. _demo-area-division-book-iii:
 
 Proportional Area Divisions & ∛100 (Metrica Book III)

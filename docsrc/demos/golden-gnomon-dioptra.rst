@@ -1,3 +1,7 @@
+:order: 5
+:kicker: Dioptra · Q(phi) & Geodetic Tunnel
+:description: Universal golden gnomon construction over Q(phi) paired with Hero's tunnel-alignment dioptra geometry (12, 5, 13).
+
 .. _demo-golden-gnomon-dioptra:
 
 Universal Golden Gnomon & Dioptra Mountain Tunnel
