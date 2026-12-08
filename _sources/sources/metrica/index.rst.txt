@@ -11,20 +11,12 @@
 Metrica — Sources & Build
 =========================
 
-.. rubric:: Source Provenance & Semantic Assembly — :doc:`Read Metrica </metrica/index>`
+.. rubric:: Archival Witnesses & Critical Editions — :doc:`Read Metrica </metrica/index>`
 
 The Journey
 -----------
 
-*Metrica* is transcribed directly from Public Domain archival scans indexed in ``resources/metrica/``, preserving original pagination and figure provenance without relying on raw OCR.
-
-Semantic Assembly & Graphics
-----------------------------
-
-* **Folio-to-Codex Assembly** — Visually inspected archival folios under ``resources/metrica/`` compile into synchronized reading tracks (EN · EL · Summary · Notes) with bottom-bar folio links and GitHub provenance tables.
-* **Structured Semantic Apparatus** — Prose tracks carry cross-corpus links to definitions, people, primary-source citations, and symbolic modeling studies.
-
-.. include:: _stats.rst.inc
+*Metrica* is transcribed directly from Public Domain archival scans, preserving original pagination and figure provenance without relying on raw OCR.
 
 Specimen Pages
 --------------

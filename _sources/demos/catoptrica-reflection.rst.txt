@@ -1,3 +1,7 @@
+:order: 3
+:kicker: Catoptrica · Shortest-Path Unfolding
+:description: Exact symbolic proof over Q(sqrt(2), sqrt(5)) of Hero's law of equal angles of reflection via mirror-image unfolding.
+
 .. _demo-catoptrica-reflection:
 
 Shortest-Path Law of Reflection (Catoptrica Prop. 4)

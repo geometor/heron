@@ -1,5 +1,5 @@
 :order: 20
-:type: book
+:type: section
 :layout: book
 :canonical_id: Metrica II
 :book_subtitle: Cones, Cylinders, Frusta, Torus, Method Vaults, Five Regular Solids & Bath Displacement

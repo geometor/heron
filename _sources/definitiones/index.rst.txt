@@ -16,6 +16,7 @@
 :kicker: Hultsch 1864 & Heiberg 1912 · 133 Definitions · Universal Gnomon
 :description: A philosophical primer enriching Euclid's static boundaries with kinematic generation, rigid-motion symmetry.
 :card_image: _static/figures/heronian-golden-gnomon.svg
+:media_style: vector
 
 .. _unit-definitiones-catoptrica-dioptra-en:
 .. _definitiones-index:
