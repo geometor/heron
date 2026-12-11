@@ -884,7 +884,8 @@
       "description": "Babylonian-Heronian exact rational square-root iteration for sqrt(720) = 12sqrt(5) on the (7, 8, 9) triangle.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Iterative Square-Root Extraction on √720 (Metrica I.8)",
+      "image": "https://geometor.github.io/heron/_static/constructions/heron-i8-incircle.svg",
+      "image_alt": "Exact geometor.model Construction of Hero Metrica I.8 on (13, 14, 15)",
       "labels": [
         "demo-sqrt-720-iteration"
       ]
@@ -1215,7 +1216,8 @@
       "description": "Proposition I.2 (Right-Angled Triangle, Schöne p. 8):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.2: Area of a Right-Angled Triangle",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1235,7 +1237,8 @@
       "description": "Proposition I.3 (Isosceles Triangle, Schöne pp. 8–10):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.3: Area of an Isosceles Triangle",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1255,7 +1258,8 @@
       "description": "Proposition I.4 (Acute vs. Obtuse Classification, Schöne pp. 10–12):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.4: Distinguishing Acute vs. Obtuse Scalene Triangles",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1275,7 +1279,8 @@
       "description": "Proposition I.5 (Acute Scalene Triangle, Schöne pp. 12–14):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.5: Acute-Angled Scalene Triangle on (13, 14, 15)",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1295,7 +1300,8 @@
       "description": "Proposition I.6 (Obtuse Scalene Triangle, Schöne pp. 14–16):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.6: Obtuse-Angled Scalene Triangle on (13, 11, 20)",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1315,7 +1321,8 @@
       "description": "Proposition I.7 (Unified Projection Formula, Schöne pp. 16–18):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.7: Unified Projection Formula Without Case-Splitting",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1380,7 +1387,8 @@
       "description": "Proposition I.9 (Triangles with Irrational Sides, Schöne pp. 24–26): When one or more sides of a triangle are given only in square (quadrance, e.g., AB^2 = 20, BC^2 = 12), extract their approximate rational roots by the method of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.9: Triangles with Irrational Sides",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1441,7 +1449,8 @@
       "description": "Proposition I.11 (Isosceles Trapezium, Schöne pp. 28–30):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.11: Area of an Isosceles Trapezium",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1461,7 +1470,8 @@
       "description": "Proposition I.12 (Acute General Trapezium, Schöne pp. 30–32):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.12: Acute-Angled General Trapezium",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1481,7 +1491,8 @@
       "description": "Proposition I.13 (Obtuse General Trapezium, Schöne pp. 32–36):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.13: Obtuse-Angled General Trapezium",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1501,7 +1512,8 @@
       "description": "Proposition I.14 (Rhombus, Schöne pp. 36–38):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.14: Area of a Rhombus",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1521,7 +1533,8 @@
       "description": "Proposition I.15 (Rhomboid, Schöne pp. 38–42):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.15: Area of a Rhomboid (Parallelogram)",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1541,7 +1554,8 @@
       "description": "Proposition I.16 (General & Re-Entrant Quadrilaterals, Schöne pp. 42–46):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.16: Arbitrary Convex & Re-Entrant Quadrilaterals",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1561,7 +1575,8 @@
       "description": "To measure every regular n-gon of given side a from n = 3 through n = 12, let us first find the area A_3 of the equilateral triangle (n = 3) both geometrically and by a close rational multiplier.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.17: Area of an Equilateral Triangle",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1626,7 +1641,8 @@
       "description": "Proposition I.19 (Regular Hexagon, Schöne pp. 54–56):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.19: Area of a Regular Hexagon",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1646,7 +1662,8 @@
       "description": "Proposition I.20 (Regular Heptagon, Schöne pp. 56–58):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.20: Area of a Regular Heptagon",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1666,7 +1683,8 @@
       "description": "Proposition I.21 (Regular Octagon, Schöne pp. 58–60):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.21: Area of a Regular Octagon",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1728,7 +1746,8 @@
       "description": "Proposition I.23 (Regular Decagon, Schöne pp. 62–64):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.23: Regular Decagon over Q(φ)",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1748,7 +1767,8 @@
       "description": "Proposition I.24 (Regular Hendecagon / 11-gon, Schöne pp. 64–66):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.24: Regular Hendecagon via the Table of Chords",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1768,7 +1788,8 @@
       "description": "Proposition I.25 (Regular Dodecagon, Schöne pp. 64–66):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.25: Area of a Regular Dodecagon",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1873,7 +1894,8 @@
       "description": "Proposition I.28 (Ancient Circular Segment Rule, Schöne pp. 72–74):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.28: Ancient Trapezoidal Approximation of a Circular Segment",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1893,7 +1915,8 @@
       "description": "Proposition I.29 (Refined Circular Segment Rule, Schöne pp. 74–76):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.29: Refined Circular Segment Formula with 1/14 Correction",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1913,7 +1936,8 @@
       "description": "Proposition I.30 (Reconstructing the Full Circle, Schöne pp. 76–78):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.30: Circle Diameter from Chord and Sagitta",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1933,7 +1957,8 @@
       "description": "Proposition I.31 (Archimedean Lower Bound on Circular Segments, Schöne pp. 78–80):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.31: Circular Segment Strictly Exceeds Four-Thirds Inscribed Triangle",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1953,7 +1978,8 @@
       "description": "Proposition I.32 (Major Circular Segment, Schöne p. 78):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.32: Circular Segment Greater Than a Semicircle",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -1973,7 +1999,8 @@
       "description": "Proposition I.33 (Circular Sector, Schöne p. 80):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.33: Circular Sector & Chord-Arc Mensuration",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -2036,7 +2063,8 @@
       "description": "Proposition I.35 (Area of a Parabolic Segment, Schöne pp. 82–84):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.35: Area of a Parabolic Segment via Archimedes’ Method",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -2056,7 +2084,8 @@
       "description": "Proposition I.36 (Right Cylinder Lateral Surface, Schöne pp. 84–86):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.36: Lateral Surface of a Right Cylinder",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -2076,7 +2105,8 @@
       "description": "Proposition I.37 (Right Isosceles Cone Lateral Surface, Schöne pp. 86–88):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.37: Lateral Surface of a Right Isosceles Cone",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -2138,7 +2168,8 @@
       "description": "Proposition I.39 (Spherical Segment / Cap Surface, Schöne pp. 88–90):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. I.39: Surface Area of a Spherical Segment (Cap)",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Μετρικῶν Α΄ η΄ — Κύκλος ἐγγεγραμμένος ΔΕΖ καὶ ὅμοια τρίγωνα ΑΗΔ, ΓΒΛ",
       "facets": {
         "languages": [
           "English"
@@ -2262,7 +2293,8 @@
       "description": "Proposition II.1 (Right & Oblique Cylinders, Schöne pp. 94–96):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.1: Volume of a Right or Oblique Cylinder",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2283,7 +2315,8 @@
       "description": "Proposition II.2 (Right & Oblique Cones, Schöne pp. 96–98):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.2: Volume of a Right or Oblique Cone",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2303,7 +2336,8 @@
       "description": "Proposition II.3 (Polygonal Prisms, Schöne pp. 98–100):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.3: Hexagonal & Polygonal Prisms",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2323,7 +2357,8 @@
       "description": "Proposition II.4 (Pyramids, Schöne pp. 100–104):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.4: Pyramids on Triangular & Polygonal Bases",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2343,7 +2378,8 @@
       "description": "Proposition II.5 (Pyramid Altitude via Slant Edge, Schöne pp. 104–108):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.5: Altitude of a Pyramid from Slant Edges",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2363,7 +2399,8 @@
       "description": "Proposition II.6 (Square Pyramidal Frustum, Schöne pp. 108–112):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.6: Square Pyramidal Frustum via Mean-Plus-Third-Difference",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2383,7 +2420,8 @@
       "description": "Proposition II.7 (Triangular & Polygonal Frusta, Schöne pp. 112–114):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.7: Triangular & Polygonal Pyramidal Frusta",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2403,7 +2441,8 @@
       "description": "Proposition II.8 (The Βωμίσκος / Hip-Roof Wedge / Prismatoid, Schöne pp. 114–116):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.8: The Bomiskos (Hip-Roof Wedge / Prismatoid)",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2423,7 +2462,8 @@
       "description": "Proposition II.9 (Circular Conical Frustum, Schöne pp. 116–118):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.9: Conical Frustum via Mean-Plus-Third-Difference",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2443,7 +2483,8 @@
       "description": "Proposition II.10 (Conical Frustum from Slant Side, Schöne pp. 118–120):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.10: Alternative Conical Frustum & Slant-Side Reduction",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2463,7 +2504,8 @@
       "description": "Proposition II.11 (Volume of a Sphere, Schöne pp. 120–122):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.11: Volume of a Sphere (11/21 d³)",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2484,7 +2526,8 @@
       "description": "Proposition II.12 (Spherical Segment & Basin, Schöne pp. 122–126):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.12: Spherical Segment, Vaulted Basin & Apse Niche",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2548,7 +2591,8 @@
       "description": "Proposition II.14 (Cylindrical Hoof / Ungula, Schöne pp. 130–131; fol. 96v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.14: Cylindrical Ungula (Hoof) via Archimedes’ Method",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2610,7 +2654,8 @@
       "description": "Proposition II.16 (Regular Tetrahedron / Pyramid, Schöne pp. 132–134; fol. 97r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.16: Volume of a Regular Tetrahedron",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2631,7 +2676,8 @@
       "description": "Proposition II.17 (Regular Octahedron, Schöne pp. 134–135; fol. 97v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.17: Volume of a Regular Octahedron",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2651,7 +2697,8 @@
       "description": "Proposition II.18 (Regular Icosahedron, Schöne pp. 135–136; fol. 98r):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.18: Volume of a Regular Icosahedron over Q(φ)",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2671,7 +2718,8 @@
       "description": "Proposition II.19 (Regular Dodecahedron, Schöne pp. 136–138; fol. 98v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. II.19: Volume of a Regular Dodecahedron over Q(φ)",
+      "image": "https://geometor.github.io/heron/_static/figures/dionysodorus-torus-section.svg",
+      "image_alt": "Μετρικῶν Β΄ ιγ΄ — Ἡ Περὶ τῆς Σπείρας Μέτρησις Διονυσοδώρου",
       "facets": {
         "languages": [
           "English"
@@ -2928,7 +2976,8 @@
       "description": "Proposition III.3 (Division from an Arbitrary Point on a Side, Schöne pp. 144–146):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.3: Dividing a Triangle from an Arbitrary Side Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -2948,7 +2997,8 @@
       "description": "Proceeding from triangles to trapezia and quadrilaterals (cf. Euclid, On Divisions of Figures):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.4: Dividing a Trapezium from a Vertex or Base Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -2969,7 +3019,8 @@
       "description": "Proposition III.5 (Parallel Cut of a Trapezium, Schöne pp. 148–152):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.5: Parallel Cut of a Trapezium via Weighted RMS",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -2989,7 +3040,8 @@
       "description": "Proposition III.6 (Quadrilateral Division from a Vertex, Schöne pp. 152–154):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.6: Dividing a Quadrilateral from a Vertex",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3009,7 +3061,8 @@
       "description": "Proposition III.7 (Quadrilateral Division Parallel to a Given Side, Schöne pp. 154–158):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.7: Dividing a Quadrilateral Parallel to a Side",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3029,7 +3082,8 @@
       "description": "Proposition III.8 (Quadrilateral Division from a Side Point, Schöne pp. 158–160):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.8: Dividing a Quadrilateral from a Side Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3049,7 +3103,8 @@
       "description": "Proposition III.9 (Dividing a Circle & Concentric Ring, Schöne pp. 160–162):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.9: Dividing a Circle & Concentric Ring (Annulus)",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3069,7 +3124,8 @@
       "description": "Proposition III.10 (Exterior-Point Division of a Triangle, Schöne pp. 162–164):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.10: Dividing a Triangle Through an Exterior Point (I)",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3089,7 +3145,8 @@
       "description": "Proposition III.11 (Exterior-Point Division — Angle Sector Case, Schöne pp. 164–166):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.11: Dividing a Triangle Through an Exterior Point (II)",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3109,7 +3166,8 @@
       "description": "Proposition III.12 (Exterior-Point Division — Diorismos & Minimum Area, Schöne pp. 166–168):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.12: Dividing a Triangle Through an Exterior Point (III)",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3129,7 +3187,8 @@
       "description": "Proposition III.13 (Exterior-Point Division of a Trapezium, Schöne pp. 168–169):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.13: Dividing a Trapezium Through an Exterior Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3149,7 +3208,8 @@
       "description": "Proposition III.14 (Exterior-Point Division of a Quadrilateral, Schöne pp. 169–170):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.14: Dividing a Quadrilateral Through an Exterior Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3169,7 +3229,8 @@
       "description": "Proposition III.15 (Polygon Division from a Vertex, Schöne pp. 170–171):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.15: Dividing a Polygon from a Vertex",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3189,7 +3250,8 @@
       "description": "Proposition III.16 (Polygon Division from a Side Point, Schöne p. 171):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.16: Dividing a Polygon from a Boundary Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3209,7 +3271,8 @@
       "description": "Proposition III.17 (Parallel Polygon Division, Schöne pp. 171–172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.17: Dividing a Polygon Parallel to a Given Line",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3229,7 +3292,8 @@
       "description": "Proposition III.18 (Interior-Point Polygon Division, Schöne p. 172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.18: Dividing a Polygon Through an Interior Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3249,7 +3313,8 @@
       "description": "Proposition III.19 (Exterior-Point Polygon Division, Schöne p. 172):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.19: Dividing a Polygon Through an Exterior Point",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3312,7 +3377,8 @@
       "description": "Proposition III.21 (Dividing a Pyramidal Frustum, Schöne pp. 178–180):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.21: Dividing a Pyramidal Frustum Parallel to Its Bases",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3332,7 +3398,8 @@
       "description": "Proposition III.22 (Dividing a Conical Frustum, Schöne pp. 180–182):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.22: Dividing a Conical Frustum Parallel to Its Bases",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -3352,7 +3419,8 @@
       "description": "Proposition III.23 (Dividing a Sphere by a Plane, Schöne pp. 182–184; fol. 107v):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Prop. III.23: Dividing a Sphere in a Given Ratio",
+      "image": "https://geometor.github.io/heron/_static/figures/metrica-iii-area-division.svg",
+      "image_alt": "Μετρικῶν Γ΄ α΄ — Διαίρεσις Τριγώνου ἀπὸ Κορυφῆς",
       "facets": {
         "languages": [
           "English"
@@ -4026,7 +4094,8 @@
       "description": "Wilhelm Schmidt & Ludwig Nix (eds.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica (Leipzig: B. G. Teubner, pp. 301–373) [1900] Key: schmidt:1900 Critical edition of…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. II, Fasc. 1: Mechanica et Catoptrica",
+      "image": "https://geometor.github.io/heron/_static/figures/catoptrica-reflection.svg",
+      "image_alt": "Catoptrics — Sources & Build",
       "facets": {
         "author": "Wilhelm Schmidt & Ludwig Nix (eds.)",
         "year": "1269",
@@ -4051,7 +4120,8 @@
       "description": "Johan Ludvig Heiberg (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus (Leipzig: B. G. Teubner, §§1–138) [1912] Key: heiberg:1912 Teubner standard…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. IV: Heronis Definitiones cum variis collectionibus",
+      "image": "https://geometor.github.io/heron/_static/figures/heronian-golden-gnomon.svg",
+      "image_alt": "Definitions — Sources & Build",
       "facets": {
         "author": "Johan Ludvig Heiberg (ed.)",
         "year": "1864",
@@ -4208,7 +4278,8 @@
       "description": "Hermann Schöne (ed.) — Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica (Leipzig: B. G. Teubner, pp. 2–315) [1903] Key: schoene:1903 Editio princeps of…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/heron/_static/medallion.svg",
-      "image_alt": "Heronis Alexandrini Opera quae supersunt omnia, Vol. III: Rationes dimetiendi et Commentatio dioptrica",
+      "image": "https://geometor.github.io/heron/_static/figures/heron-i8-incircle.svg",
+      "image_alt": "Metrica — Sources & Build",
       "facets": {
         "author": "Hermann Schöne (ed.)",
         "year": "1903",
